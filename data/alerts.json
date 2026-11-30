@@ -1,5 +1,34 @@
 [
   {
+    "created_at": "2026-11-30T14:41:56.613860+00:00",
+    "form_type": "485BPOS",
+    "cik": "0002043954",
+    "company_name": "REX ETF Trust",
+    "accession_number": "0001999371-26-026435",
+    "filed_date": "2026-11-27",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/2043954/000199937126026435/0001999371-26-026435-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/2043954/000199937126026435/rex-485bpos_113026.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/2043954/000199937126026435/rex-485bpos_113026.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: REX ETF Trust\nETF Name: Other Information Signatures Index to Exhibits Exhibits REX ETF TRUST\nStrategy: The Fund seeks to employ its investment strategy regardless of whether there are periods of adverse market, economic, or other conditions and will not seek to take temporary defensive positions during such periods The Fund seeks to employ its investment strategy regardless of whether there are periods of adverse market, economic, or other conditions and will not seek to take temporary defensive positions during such\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "REX ETF Trust",
+        "etf_name": "Other Information Signatures Index to Exhibits Exhibits REX ETF TRUST",
+        "strategy": "The Fund seeks to employ its investment strategy regardless of whether there are periods of adverse market, economic, or other conditions and will not seek to take temporary defensive positions during such periods The Fund seeks to employ its investment strategy regardless of whether there are periods of adverse market, economic, or other conditions and will not seek to take temporary defensive positions during such",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-11-28T02:52:53.563077+00:00",
     "form_type": "485APOS",
     "cik": "0001689873",
@@ -14465,35 +14494,6 @@
         "filer": "Van Kampen Unit Trusts Taxable Income Series 408",
         "etf_name": "INVESTMENT GRADE INCOME TRUST",
         "strategy": "This fee may be adjusted for increases in consumer prices for services under the category \u201cServices Less Rent of Shelter\u201d in the Consumer Price Index for All Urban Consumers 6 PORTFOLIO As of June 30, 2026, the Investment Grade Income Trust, 20+ Year Series 27 consists of issues which are payable from the income of a specific project, authority or corporation, as applicable",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-22T16:06:01.575465+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001537760",
-    "company_name": "Van Kampen Unit Trusts Taxable Income Series 407",
-    "accession_number": "0001528621-26-001120",
-    "filed_date": "2026-10-22",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1537760/000152862126001120/0001528621-26-001120-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1537760/000152862126001120/tis407_485.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1537760/000152862126001120/tis407_485.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Van Kampen Unit Trusts Taxable Income Series 407\nETF Name: INVESTMENT GRADE INCOME TRUST\nStrategy: This fee may be adjusted for increases in consumer prices for services under the category \u201cServices Less Rent of Shelter\u201d in the Consumer Price Index for All Urban Consumers 6 PORTFOLIO As of June 30, 2026, the Investment Grade Income Trust, 20+ Year Series 26 consists of issues which are payable from the income of a specific project, authority or corporation, as applicable\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Van Kampen Unit Trusts Taxable Income Series 407",
-        "etf_name": "INVESTMENT GRADE INCOME TRUST",
-        "strategy": "This fee may be adjusted for increases in consumer prices for services under the category \u201cServices Less Rent of Shelter\u201d in the Consumer Price Index for All Urban Consumers 6 PORTFOLIO As of June 30, 2026, the Investment Grade Income Trust, 20+ Year Series 26 consists of issues which are payable from the income of a specific project, authority or corporation, as applicable",
         "is_alert_worthy": "LOW"
       }
     ],
