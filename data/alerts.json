@@ -1,5 +1,121 @@
 [
   {
+    "created_at": "2026-12-04T19:17:42.669018+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001503123",
+    "company_name": "DBX ETF TRUST",
+    "accession_number": "0000088053-26-000935",
+    "filed_date": "2026-12-04",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1503123/000008805326000935/0000088053-26-000935-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1503123/000008805326000935/dbxetf-20261204.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1503123/000008805326000935/dbxetf-20261204.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: DBX ETF TRUST\nETF Name: Climate Improvers ETF\nStrategy: $ 15 $ 48 $ 85 $ 192 PORTFOLIO TURNOVER The fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio) The Underlying Index\u2019s ESG methodology, and thus the fund\u2019s investment strategy, limits the types and number of investment opportunities available to the fund and, as a result, the fund may underperform other funds that do not have an ESG focus\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "DBX ETF TRUST",
+        "etf_name": "Climate Improvers ETF",
+        "strategy": "$ 15 $ 48 $ 85 $ 192 PORTFOLIO TURNOVER The fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio) The Underlying Index\u2019s ESG methodology, and thus the fund\u2019s investment strategy, limits the types and number of investment opportunities available to the fund and, as a result, the fund may underperform other funds that do not have an ESG focus",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-04T19:17:45.858442+00:00",
+    "form_type": "485BPOS",
+    "cik": "0000088525",
+    "company_name": "GUGGENHEIM FUNDS TRUST",
+    "accession_number": "0001193125-26-487917",
+    "filed_date": "2026-12-04",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/88525/000119312526487917/0001193125-26-487917-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/88525/000119312526487917/d180206d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/88525/000119312526487917/d180206d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: GUGGENHEIM FUNDS TRUST\nETF Name: Unknown\nStrategy: by investing, under normal circumstances, at least 80% of its assets (net assets, plus the amount of any borrowings for investment purposes) in debt securities and in derivatives and other instruments that have economic characteristics and provide investment exposure similar to debt securities\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "GUGGENHEIM FUNDS TRUST",
+        "etf_name": "Unknown",
+        "strategy": "by investing, under normal circumstances, at least 80% of its assets (net assets, plus the amount of any borrowings for investment purposes) in debt securities and in derivatives and other instruments that have economic characteristics and provide investment exposure similar to debt securities",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-04T19:17:48.737214+00:00",
+    "form_type": "485APOS",
+    "cik": "0001924868",
+    "company_name": "Tidal Trust II",
+    "accession_number": "0001999371-26-026967",
+    "filed_date": "2026-12-04",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126026967/0001999371-26-026967-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1924868/000199937126026967/catapult_485apos-120426.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126026967/catapult_485apos-120426.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Tidal Trust II\nETF Name: XFUNDS SpaceX Catapult ETF\nStrategy: The Fund seeks to generate total return by actively managing a portfolio of structured instruments linked to SpaceX (\u201cSPCX\u201d) common stock Although your actual costs may be higher or lower, based on these assumptions your costs would be: 1 Year 3 Years $XX $XX Portfolio Turnover The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Tidal Trust II",
+        "etf_name": "XFUNDS SpaceX Catapult ETF",
+        "strategy": "The Fund seeks to generate total return by actively managing a portfolio of structured instruments linked to SpaceX (\u201cSPCX\u201d) common stock Although your actual costs may be higher or lower, based on these assumptions your costs would be: 1 Year 3 Years $XX $XX Portfolio Turnover The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio)",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-04T19:17:51.035175+00:00",
+    "form_type": "485BPOS",
+    "cik": "0002081107",
+    "company_name": "Tidal Trust V",
+    "accession_number": "0001999371-26-026963",
+    "filed_date": "2026-12-04",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126026963/0001999371-26-026963-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/2081107/000199937126026963/aglt-485bpos_120426.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126026963/aglt-485bpos_120426.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Tidal Trust V\nETF Name: Unknown\nStrategy: The Fund seeks daily investment results, before\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Tidal Trust V",
+        "etf_name": "Unknown",
+        "strategy": "The Fund seeks daily investment results, before",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-12-04T10:15:26.468021+00:00",
     "form_type": "485APOS",
     "cik": "0001648403",
@@ -14378,122 +14494,6 @@
         "filer": "ETF Series Solutions",
         "etf_name": "Total Annual Fund",
         "strategy": "The Fund\u2019s investment objective has been adopted as a non-fundamental investment policy and may be changed without shareholder approval upon written notice to shareholders",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-23T23:21:27.206788+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001683471",
-    "company_name": "Listed Funds Trust",
-    "accession_number": "0000894189-26-029655",
-    "filed_date": "2026-10-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1683471/000089418926029655/0000894189-26-029655-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1683471/000089418926029655/ck0001683471-20261023.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1683471/000089418926029655/ck0001683471-20261023.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Listed Funds Trust\nETF Name: Spear Alpha ETF\nStrategy: The Fund is an actively managed exchange-traded fund (\u201cETF\u201d) that invests primarily in equity securities, including common stock or American depositary receipts (\u201cADRs\u201d), of companies that Spear Advisors LLC (the \u201cAdviser\u201d), the Fund\u2019s investment adviser, believes are poised to benefit from breakthrough innovation in industrial technology\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Listed Funds Trust",
-        "etf_name": "Spear Alpha ETF",
-        "strategy": "The Fund is an actively managed exchange-traded fund (\u201cETF\u201d) that invests primarily in equity securities, including common stock or American depositary receipts (\u201cADRs\u201d), of companies that Spear Advisors LLC (the \u201cAdviser\u201d), the Fund\u2019s investment adviser, believes are poised to benefit from breakthrough innovation in industrial technology",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-23T20:22:22.639662+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000790525",
-    "company_name": "BLACKROCK INTERNATIONAL SELECT EQUITY FUND",
-    "accession_number": "0001193125-26-430410",
-    "filed_date": "2026-10-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/790525/000119312526430410/0001193125-26-430410-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/790525/000119312526430410/d98711d485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/790525/000119312526430410/d98711d485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: BLACKROCK INTERNATIONAL SELECT EQUITY FUND\nETF Name: Prospectus BlackRock International Select Equity Fund\nStrategy: of the Fund is to seek capital appreciation primarily through investment in equities of corporations domiciled in European countries This investment objective, as just stated, is a fundamental policy of the Fund and may not be changed without approval of a majority of the Fund\u2019s outstanding voting securities, as defined in the Investment Company Act of 1940, as amended (the \u201cInvestment Company Act\u201d)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "BLACKROCK INTERNATIONAL SELECT EQUITY FUND",
-        "etf_name": "Prospectus BlackRock International Select Equity Fund",
-        "strategy": "of the Fund is to seek capital appreciation primarily through investment in equities of corporations domiciled in European countries This investment objective, as just stated, is a fundamental policy of the Fund and may not be changed without approval of a majority of the Fund\u2019s outstanding voting securities, as defined in the Investment Company Act of 1940, as amended (the \u201cInvestment Company Act\u201d)",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-23T20:22:31.592154+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000225635",
-    "company_name": "BLACKROCK MUNICIPAL BOND FUND, INC.",
-    "accession_number": "0001193125-26-430399",
-    "filed_date": "2026-10-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/225635/000119312526430399/0001193125-26-430399-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/225635/000119312526430399/d103859d485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/225635/000119312526430399/d103859d485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: BLACKROCK MUNICIPAL BOND FUND, INC\nETF Name: BlackRock National Municipal Fund\nStrategy: BlackRock cannot predict the effects of any new governmental regulation that may be implemented on the ability of the Fund to use swaps or any other financial derivative product, and there can be no assurance that any new governmental regulation will not adversely affect the Fund\u2019s ability to achieve its investment objective\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "BLACKROCK MUNICIPAL BOND FUND, INC",
-        "etf_name": "BlackRock National Municipal Fund",
-        "strategy": "BlackRock cannot predict the effects of any new governmental regulation that may be implemented on the ability of the Fund to use swaps or any other financial derivative product, and there can be no assurance that any new governmental regulation will not adversely affect the Fund\u2019s ability to achieve its investment objective",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-23T20:22:35.362398+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000315774",
-    "company_name": "FORUM FUNDS",
-    "accession_number": "0001398344-26-018704",
-    "filed_date": "2026-10-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/315774/000139834426018704/0001398344-26-018704-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/315774/000139834426018704/fp0101401-1_485bposixbrl.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/315774/000139834426018704/fp0101401-1_485bposixbrl.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: FORUM FUNDS\nETF Name: This important section summarizes each Fund\nStrategy: There is no guarantee that the Fund will meet its investment objective The Fund is actively managed, and its performance will reflect the Adviser\u2019s ability to make investment decisions that are suited to achieving the Fund\u2019s investment objective\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "FORUM FUNDS",
-        "etf_name": "This important section summarizes each Fund",
-        "strategy": "There is no guarantee that the Fund will meet its investment objective The Fund is actively managed, and its performance will reflect the Adviser\u2019s ability to make investment decisions that are suited to achieving the Fund\u2019s investment objective",
         "is_alert_worthy": "LOW"
       }
     ],
