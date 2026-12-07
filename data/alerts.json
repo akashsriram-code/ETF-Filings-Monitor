@@ -1,5 +1,92 @@
 [
   {
+    "created_at": "2026-12-07T16:11:01.670202+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001314414",
+    "company_name": "Northern Lights Fund Trust",
+    "accession_number": "0001580642-26-008142",
+    "filed_date": "2026-12-07",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1314414/000158064226008142/0001580642-26-008142-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1314414/000158064226008142/wintonmanaged-futures_485b.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1314414/000158064226008142/wintonmanaged-futures_485b.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Northern Lights Fund Trust\nETF Name: Winton Managed Futures ETF\nStrategy: The following is a summary description of The Fund seeks to achieve its investment objective by pursuing a diversified managed futures strategy that combines a core allocation to a managed futures (or trend-following) strategy (i.e., where future price movements are expected to follow the direction of historical price movements) with diversifying quantitative investment strategies, such as carry (i.e The core trend-f\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Northern Lights Fund Trust",
+        "etf_name": "Winton Managed Futures ETF",
+        "strategy": "The following is a summary description of The Fund seeks to achieve its investment objective by pursuing a diversified managed futures strategy that combines a core allocation to a managed futures (or trend-following) strategy (i.e., where future price movements are expected to follow the direction of historical price movements) with diversifying quantitative investment strategies, such as carry (i.e The core trend-f",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-07T16:11:04.308822+00:00",
+    "form_type": "485APOS",
+    "cik": "0000856517",
+    "company_name": "Federated Hermes Money Market Obligations Trust",
+    "accession_number": "0001623632-26-001807",
+    "filed_date": "2026-12-07",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/856517/000162363226001807/0001623632-26-001807-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/856517/000162363226001807/mmot2827-form.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/856517/000162363226001807/mmot2827-form.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Federated Hermes Money Market Obligations Trust\nETF Name: Federated Hermes Money Market Management Digital Treasury Fund\nStrategy: The Fund is a money market fund that seeks to maintain a stable net asset value (NAV) of $1.00 per Share The Fund\u2019s investment objective is to provide current income consistent with stability of principal\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Federated Hermes Money Market Obligations Trust",
+        "etf_name": "Federated Hermes Money Market Management Digital Treasury Fund",
+        "strategy": "The Fund is a money market fund that seeks to maintain a stable net asset value (NAV) of $1.00 per Share The Fund\u2019s investment objective is to provide current income consistent with stability of principal",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-07T16:11:09.138076+00:00",
+    "form_type": "485BPOS",
+    "cik": "0000916620",
+    "company_name": "NORTHERN FUNDS",
+    "accession_number": "0001193125-26-488914",
+    "filed_date": "2026-12-07",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/916620/000119312526488914/0001193125-26-488914-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/916620/000119312526488914/d187267d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/916620/000119312526488914/d187267d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: NORTHERN FUNDS\nETF Name: CRITICAL METALS ETF NORTHERN FUNDS PROSPECTUS FUND TICKER STOCK EXCHANGE NORTHERN TRUST\nStrategy: is to seek investment results that correspond generally to the price and yield Under normal circumstances, the Fund will invest at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in securities of the Underlying Index, and in American Depositary Receipts (\u201cADRs\u201d) and Global Depositary Receipts (\u201cGDRs\u201d) representing such securities\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "NORTHERN FUNDS",
+        "etf_name": "CRITICAL METALS ETF NORTHERN FUNDS PROSPECTUS FUND TICKER STOCK EXCHANGE NORTHERN TRUST",
+        "strategy": "is to seek investment results that correspond generally to the price and yield Under normal circumstances, the Fund will invest at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in securities of the Underlying Index, and in American Depositary Receipts (\u201cADRs\u201d) and Global Depositary Receipts (\u201cGDRs\u201d) representing such securities",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-12-05T02:00:53.453203+00:00",
     "form_type": "485APOS",
     "cik": "0001556505",
@@ -14413,93 +14500,6 @@
         "filer": "Tidal Trust II",
         "etf_name": "Blueprint Chesapeake Multi-Asset Trend ETF",
         "strategy": "The Blueprint Chesapeake Multi-Asset Trend ETF (the \u201cFund\u201d) seeks to preserve capital and generate long-term capital appreciation The Chesapeake Multi Asset Trend Program is comprised of two components: (i) Derivatives Component : The Fund will invest both long and short through investments in options, futures contracts and futures-related instruments (such as forwards) and spot contracts in global markets across a w",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-26T17:32:35.895850+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000047071",
-    "company_name": "BRUCE FUND INC",
-    "accession_number": "0001580642-26-007089",
-    "filed_date": "2026-10-26",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/47071/000158064226007089/0001580642-26-007089-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/47071/000158064226007089/bruce-fund_485b.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/47071/000158064226007089/bruce-fund_485b.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: BRUCE FUND INC\nETF Name: Total Annual Fund\nStrategy: of long-term capital appreciation by investing primarily in domestic common stocks and bonds, including convertible bonds and \u201czero coupon\u201d government bonds The Fund\u2019s adviser (Bruce & Co., Inc.) seeks to achieve the Fund\u2019s objective of long-term capital appreciation by investing primarily in domestic common stocks and bonds, including convertible bonds and \u201czero coupon\u201d government bonds At times, the adviser\u2019s strat\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "BRUCE FUND INC",
-        "etf_name": "Total Annual Fund",
-        "strategy": "of long-term capital appreciation by investing primarily in domestic common stocks and bonds, including convertible bonds and \u201czero coupon\u201d government bonds The Fund\u2019s adviser (Bruce & Co., Inc.) seeks to achieve the Fund\u2019s objective of long-term capital appreciation by investing primarily in domestic common stocks and bonds, including convertible bonds and \u201czero coupon\u201d government bonds At times, the adviser\u2019s strat",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-26T17:32:38.876403+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000765485",
-    "company_name": "INSTITUTIONAL FIDUCIARY TRUST",
-    "accession_number": "0001655589-26-001395",
-    "filed_date": "2026-10-26",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/765485/000165558926001395/0001655589-26-001395-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/765485/000165558926001395/c485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/765485/000165558926001395/c485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: INSTITUTIONAL FIDUCIARY TRUST\nETF Name: Imposed on Purchases None Annual Fund\nStrategy: Government Money Market Portfolio (Master Portfolio), in which the Fund seeks to invest all of its assets in order to pursue its investment goal Government Money Market Fund $ 17 $ 94 $ 178 $ 425 Principal Investment Strategies The Fund is a \"feeder fund\" that invests, through the Master Portfolio, at least 99.5% of its total assets in Government securities, cash and repurchase agreements collateralized fully by Gove\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "INSTITUTIONAL FIDUCIARY TRUST",
-        "etf_name": "Imposed on Purchases None Annual Fund",
-        "strategy": "Government Money Market Portfolio (Master Portfolio), in which the Fund seeks to invest all of its assets in order to pursue its investment goal Government Money Market Fund $ 17 $ 94 $ 178 $ 425 Principal Investment Strategies The Fund is a \"feeder fund\" that invests, through the Master Portfolio, at least 99.5% of its total assets in Government securities, cash and repurchase agreements collateralized fully by Gove",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-26T17:32:42.535037+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001722388",
-    "company_name": "Tidal Trust III",
-    "accession_number": "0001999371-26-023502",
-    "filed_date": "2026-10-26",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1722388/000199937126023502/0001999371-26-023502-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1722388/000199937126023502/impact-485bpos_102826.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1722388/000199937126023502/impact-485bpos_102826.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Tidal Trust III\nETF Name: Unknown\nStrategy: The Impact Shares Women\u2019s Empowerment ETF (the \u201cFund\u201d or the \u201cWomen\u2019s ETF\u201d) seeks investment results that, before\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Tidal Trust III",
-        "etf_name": "Unknown",
-        "strategy": "The Impact Shares Women\u2019s Empowerment ETF (the \u201cFund\u201d or the \u201cWomen\u2019s ETF\u201d) seeks investment results that, before",
         "is_alert_worthy": "LOW"
       }
     ],
