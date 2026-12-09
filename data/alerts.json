@@ -1,5 +1,34 @@
 [
   {
+    "created_at": "2026-12-09T14:48:54.470427+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001727074",
+    "company_name": "PGIM ETF TRUST",
+    "accession_number": "0001727074-26-000228",
+    "filed_date": "2026-12-08",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1727074/000172707426000228/0001727074-26-000228-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1727074/000172707426000228/f46797d1.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1727074/000172707426000228/f46797d1.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: PGIM ETF TRUST\nETF Name: PGIM Investment Grade CLO ETF\nStrategy: To seek to maximize total return, through a combination of current income and capital appreciation\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "PGIM ETF TRUST",
+        "etf_name": "PGIM Investment Grade CLO ETF",
+        "strategy": "To seek to maximize total return, through a combination of current income and capital appreciation",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-12-09T02:13:20.559051+00:00",
     "form_type": "485BPOS",
     "cik": "0001655589",
@@ -14471,35 +14500,6 @@
         "filer": "Northern Lights Fund Trust",
         "etf_name": "DF TACTICAL INCOME FUND",
         "strategy": "6 DF TACTICAL INCOME FUND \u2013 Investment Objectives: The DF Tactical Income Fund\u2019s (the \u201cFund\u201d) primary investment objective is total return from income and capital appreciation with capital preservation as a secondary objective A higher portfolio turnover may indicate higher transaction costs and may result in higher taxes when Fund shares are held in a taxable account",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-26T21:54:59.981124+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000711080",
-    "company_name": "TOUCHSTONE STRATEGIC TRUST",
-    "accession_number": "0001193125-26-432170",
-    "filed_date": "2026-10-26",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/711080/000119312526432170/0001193125-26-432170-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/711080/000119312526432170/d61326d485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/711080/000119312526432170/d61326d485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: TOUCHSTONE STRATEGIC TRUST\nETF Name: Advisors will waive a portion of its fees or reimburse certain Fund\nStrategy: Not available.\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "TOUCHSTONE STRATEGIC TRUST",
-        "etf_name": "Advisors will waive a portion of its fees or reimburse certain Fund",
-        "strategy": "Not available.",
         "is_alert_worthy": "LOW"
       }
     ],
