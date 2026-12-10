@@ -1,5 +1,63 @@
 [
   {
+    "created_at": "2026-12-10T05:22:30.013537+00:00",
+    "form_type": "485APOS",
+    "cik": "0001547580",
+    "company_name": "Victory Portfolios II",
+    "accession_number": "0001193125-26-492131",
+    "filed_date": "2026-12-09",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1547580/000119312526492131/0001193125-26-492131-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1547580/000119312526492131/f46878d1.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1547580/000119312526492131/f46878d1.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Victory Portfolios II\nETF Name: VictoryShares Free Cash Flow Dividend ETF\nStrategy: by investing at least 80% of its net assets (plus the amount of borrowings, if any, for investment purposes) in securities in the Index The Fund employs a replication strategy, which means it generally invests in all of the securities in the Index in approximately the same proportions as the Index\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Victory Portfolios II",
+        "etf_name": "VictoryShares Free Cash Flow Dividend ETF",
+        "strategy": "by investing at least 80% of its net assets (plus the amount of borrowings, if any, for investment purposes) in securities in the Index The Fund employs a replication strategy, which means it generally invests in all of the securities in the Index in approximately the same proportions as the Index",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-10T05:22:32.679193+00:00",
+    "form_type": "485BPOS",
+    "cik": "0002078265",
+    "company_name": "Corgi ETF Trust I",
+    "accession_number": "0002078265-26-001833",
+    "filed_date": "2026-12-09",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526001833/0002078265-26-001833-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/2078265/000207826526001833/cik0002078265-20261209.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526001833/cik0002078265-20261209.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Corgi ETF Trust I\nETF Name: Corgi Bloomberg U.S. Mid Cap Dividend ETF\nStrategy: The Corgi Bloomberg 500 ETF (the \"Fund\") seeks to track the investment results, before\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Corgi ETF Trust I",
+        "etf_name": "Corgi Bloomberg U.S. Mid Cap Dividend ETF",
+        "strategy": "The Corgi Bloomberg 500 ETF (the \"Fund\") seeks to track the investment results, before",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-12-09T14:48:54.470427+00:00",
     "form_type": "485BPOS",
     "cik": "0001727074",
@@ -14442,64 +14500,6 @@
         "filer": "HUSSMAN INVESTMENT TRUST",
         "etf_name": "Hussman Strategic Market Cycle Fund",
         "strategy": "11 Investment Objective, Strategies and Related Risks INVESTMENT OBJECTIVE The Fund seeks to achieve long-term capital appreciation, with added emphasis on the protection of capital during unfavorable market conditions 12 Hussman Strategic Market Cycle Fund (800) HUSSMAN Investment Objective, Strategies and Related Risks (continued) Evaluation of Market Conditions Some risks are more rewarding than others",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-26T21:54:49.291223+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001314414",
-    "company_name": "Northern Lights Fund Trust",
-    "accession_number": "0001580642-26-007118",
-    "filed_date": "2026-10-26",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1314414/000158064226007118/0001580642-26-007118-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1314414/000158064226007118/wintonmanaged-futures_485b.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1314414/000158064226007118/wintonmanaged-futures_485b.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Northern Lights Fund Trust\nETF Name: Unknown\nStrategy: 2 TYPES OF INVESTMENTS The investment objective of the Fund and the description of the Fund\u2019s are set forth under the Fund\u2019s \u201c \u201d, \u201cInvestment Objectives\u201d and \u201cPrincipal Investment Strategy\u201d in the Prospectus The Fund\u2019s investment objective is not fundamental and may be changed without the approval of a majority of the outstanding voting securities of the Trust\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Northern Lights Fund Trust",
-        "etf_name": "Unknown",
-        "strategy": "2 TYPES OF INVESTMENTS The investment objective of the Fund and the description of the Fund\u2019s are set forth under the Fund\u2019s \u201c \u201d, \u201cInvestment Objectives\u201d and \u201cPrincipal Investment Strategy\u201d in the Prospectus The Fund\u2019s investment objective is not fundamental and may be changed without the approval of a majority of the outstanding voting securities of the Trust",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-26T21:54:53.628819+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001314414",
-    "company_name": "Northern Lights Fund Trust",
-    "accession_number": "0001580642-26-007117",
-    "filed_date": "2026-10-26",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1314414/000158064226007117/0001580642-26-007117-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1314414/000158064226007117/donoghue-funds_485b.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1314414/000158064226007117/donoghue-funds_485b.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Northern Lights Fund Trust\nETF Name: DF TACTICAL INCOME FUND\nStrategy: 6 DF TACTICAL INCOME FUND \u2013 Investment Objectives: The DF Tactical Income Fund\u2019s (the \u201cFund\u201d) primary investment objective is total return from income and capital appreciation with capital preservation as a secondary objective A higher portfolio turnover may indicate higher transaction costs and may result in higher taxes when Fund shares are held in a taxable account\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Northern Lights Fund Trust",
-        "etf_name": "DF TACTICAL INCOME FUND",
-        "strategy": "6 DF TACTICAL INCOME FUND \u2013 Investment Objectives: The DF Tactical Income Fund\u2019s (the \u201cFund\u201d) primary investment objective is total return from income and capital appreciation with capital preservation as a secondary objective A higher portfolio turnover may indicate higher transaction costs and may result in higher taxes when Fund shares are held in a taxable account",
         "is_alert_worthy": "LOW"
       }
     ],
