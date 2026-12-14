@@ -1,5 +1,34 @@
 [
   {
+    "created_at": "2026-12-14T11:04:52.683232+00:00",
+    "form_type": "486BPOS",
+    "cik": "0002039471",
+    "company_name": "Ardian Access LLC",
+    "accession_number": "0001193125-26-494929",
+    "filed_date": "2026-12-11",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/2039471/000119312526494929/0001193125-26-494929-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/2039471/000119312526494929/d143861d486bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/2039471/000119312526494929/d143861d486bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Ardian Access LLC\nETF Name: Unknown\nStrategy: The Fund\u2019s investment objective is to generate attractive risk-adjusted returns See \u201cInvestment Objective, Opportunities and Strategies\u2014Investment Objective.\u201d\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Ardian Access LLC",
+        "etf_name": "Unknown",
+        "strategy": "The Fund\u2019s investment objective is to generate attractive risk-adjusted returns See \u201cInvestment Objective, Opportunities and Strategies\u2014Investment Objective.\u201d",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-12-12T04:03:01.963764+00:00",
     "form_type": "485BPOS",
     "cik": "0001120543",
@@ -14471,35 +14500,6 @@
         "filer": "Manager Directed Portfolios",
         "etf_name": "Hood River New Opportunities Fund",
         "strategy": "The Hood River New Opportunities Fund (the \u201cNew Opportunities Fund\u201d or the \u201cFund\u201d) seeks long-term capital appreciation Although the Fund does not invest in derivatives as part of its principal investment strategy, the Fund may occasionally invest in derivative investments that are tied economically to small and mid-cap companies when it is deemed to be in the best interest of shareholders, such as to reposition the",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-27T18:02:55.797662+00:00",
-    "form_type": "486BPOS",
-    "cik": "0002005563",
-    "company_name": "Lord Abbett Flexible Income Fund",
-    "accession_number": "0000930413-26-003138",
-    "filed_date": "2026-10-27",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/2005563/000093041326003138/0000930413-26-003138-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/2005563/000093041326003138/c117674_486bpos-ixbrl.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/2005563/000093041326003138/c117674_486bpos-ixbrl.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Lord Abbett Flexible Income Fund\nETF Name: Lord Abbett Flexible Income Fund\nStrategy: The Fund seeks to achieve its investment objective by investing across both short duration fixed income securities and the private credit asset class, the latter of which includes private corporate direct lending and asset-backed private credit (\u201cPrivate Credit\u201d) In pursuing its investment objective, the Fund opportunistically seeks to enhance returns through the use of leverage by borrowing under a credit facility o\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Lord Abbett Flexible Income Fund",
-        "etf_name": "Lord Abbett Flexible Income Fund",
-        "strategy": "The Fund seeks to achieve its investment objective by investing across both short duration fixed income securities and the private credit asset class, the latter of which includes private corporate direct lending and asset-backed private credit (\u201cPrivate Credit\u201d) In pursuing its investment objective, the Fund opportunistically seeks to enhance returns through the use of leverage by borrowing under a credit facility o",
         "is_alert_worthy": "LOW"
       }
     ],
