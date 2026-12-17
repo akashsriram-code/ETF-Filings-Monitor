@@ -1,5 +1,63 @@
 [
   {
+    "created_at": "2026-12-17T16:03:16.060305+00:00",
+    "form_type": "485APOS",
+    "cik": "0001350487",
+    "company_name": "WisdomTree Trust",
+    "accession_number": "0001214659-26-015554",
+    "filed_date": "2026-12-17",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015554/0001214659-26-015554-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1350487/000121465926015554/pea10171215261485apos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015554/pea10171215261485apos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: WisdomTree Trust\nETF Name: None Annual Fund\nStrategy: LargeCap Fund) Investment Objective The WisdomTree U.S\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "WisdomTree Trust",
+        "etf_name": "None Annual Fund",
+        "strategy": "LargeCap Fund) Investment Objective The WisdomTree U.S",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-17T16:03:23.306350+00:00",
+    "form_type": "485APOS",
+    "cik": "0001350487",
+    "company_name": "WisdomTree Trust",
+    "accession_number": "0001214659-26-015553",
+    "filed_date": "2026-12-17",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015553/0001214659-26-015553-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1350487/000121465926015553/pea10161215261485apos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015553/pea10161215261485apos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: WisdomTree Trust\nETF Name: None Annual Fund\nStrategy: by investing primarily in public and private securities that provide exposure to global companies involved in artificial intelligence activities (\u201cArtificial Intelligence Companies\u201d)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "WisdomTree Trust",
+        "etf_name": "None Annual Fund",
+        "strategy": "by investing primarily in public and private securities that provide exposure to global companies involved in artificial intelligence activities (\u201cArtificial Intelligence Companies\u201d)",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-12-16T22:45:34.908537+00:00",
     "form_type": "485BPOS",
     "cik": "0001924868",
@@ -14442,64 +14500,6 @@
         "filer": "CCM INVESTMENT TRUST",
         "etf_name": "Objective The primary investment objective of the CCM Affordable Housing MBS ETF",
         "strategy": "The primary investment objective of the CCM Affordable Housing MBS ETF (the \u201cFund\u201d) is to generate a level of current income",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-28T19:32:41.094183+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001041673",
-    "company_name": "NUVEEN INVESTMENT TRUST II",
-    "accession_number": "0001193125-26-435759",
-    "filed_date": "2026-10-28",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1041673/000119312526435759/0001193125-26-435759-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1041673/000119312526435759/d300007d485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1041673/000119312526435759/d300007d485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: NUVEEN INVESTMENT TRUST II\nETF Name: Nuveen Multi Cap Value Fund\nStrategy: The investment objective of the Fund is to seek long-term capital appreciation\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "NUVEEN INVESTMENT TRUST II",
-        "etf_name": "Nuveen Multi Cap Value Fund",
-        "strategy": "The investment objective of the Fund is to seek long-term capital appreciation",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-10-28T19:32:47.134291+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001013881",
-    "company_name": "NUVEEN INVESTMENT TRUST",
-    "accession_number": "0001193125-26-435756",
-    "filed_date": "2026-10-28",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1013881/000119312526435756/0001193125-26-435756-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1013881/000119312526435756/d83016d485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1013881/000119312526435756/d83016d485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: NUVEEN INVESTMENT TRUST\nETF Name: Nuveen Global Equity Income Fund\nStrategy: The investment objective of the Fund is to seek long-term capital appreciation\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "NUVEEN INVESTMENT TRUST",
-        "etf_name": "Nuveen Global Equity Income Fund",
-        "strategy": "The investment objective of the Fund is to seek long-term capital appreciation",
         "is_alert_worthy": "LOW"
       }
     ],
