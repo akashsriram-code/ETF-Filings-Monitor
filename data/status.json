@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-18T20:12:33.001025+00:00",
+  "last_run": "2026-12-18T23:44:39.901544+00:00",
   "last_error": null,
-  "fetched_entries": 1586,
+  "fetched_entries": 1253,
   "feed_entries": 2000,
   "feed_max_pages": 20,
   "catchup_entries": 0,
@@ -12,7 +12,7 @@
   "refreshed_synopsis": 0,
   "force_refresh_synopsis": false,
   "suppress_email": false,
-  "new_alerts": 32,
+  "new_alerts": 11,
   "total_alerts": 500,
   "mode": "github-pages-scheduled-poller"
 }
