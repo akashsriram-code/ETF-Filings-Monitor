@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-20T23:45:27.857501+00:00",
-  "last_error": null,
-  "fetched_entries": 1198,
+  "last_run": "2026-12-21T02:48:13.264461+00:00",
+  "last_error": "Server error '504 Gateway Time-out' for url 'https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261221.idx'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/504",
+  "fetched_entries": 0,
   "feed_entries": 2000,
   "feed_max_pages": 20,
   "catchup_entries": 0,
