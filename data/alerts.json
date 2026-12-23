@@ -1,5 +1,92 @@
 [
   {
+    "created_at": "2026-12-23T01:43:38.208001+00:00",
+    "form_type": "485BPOS",
+    "cik": "0000809593",
+    "company_name": "AMERICAN BEACON FUNDS",
+    "accession_number": "0001133228-26-015619",
+    "filed_date": "2026-12-22",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/809593/000113322826015619/0001133228-26-015619-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/809593/000113322826015619/abf-efp29634_485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/809593/000113322826015619/abf-efp29634_485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: AMERICAN BEACON FUNDS\nETF Name: SAI, which you may access on a Fund\nStrategy: Portfolio Holdings A complete list of holdings for the American Beacon SiM High Yield Opportunities Fund and the American Beacon The London Company Income Equity Fund is made available on the Funds\u2019 website on a monthly basis approximately twenty days after the end of each month and remains available for six months thereafter Portfolio Holdings A complete list of holdings for the American Beacon SiM High Yield Opport\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "AMERICAN BEACON FUNDS",
+        "etf_name": "SAI, which you may access on a Fund",
+        "strategy": "Portfolio Holdings A complete list of holdings for the American Beacon SiM High Yield Opportunities Fund and the American Beacon The London Company Income Equity Fund is made available on the Funds\u2019 website on a monthly basis approximately twenty days after the end of each month and remains available for six months thereafter Portfolio Holdings A complete list of holdings for the American Beacon SiM High Yield Opport",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-23T01:43:43.925810+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001516212",
+    "company_name": "SSGA Active Trust",
+    "accession_number": "0001193125-26-506964",
+    "filed_date": "2026-12-22",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1516212/000119312526506964/0001193125-26-506964-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1516212/000119312526506964/d362952d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1516212/000119312526506964/d362952d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: SSGA Active Trust\nETF Name: My2031 Corporate Bond ETF\nStrategy: Under normal circumstances, SSGA Funds\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "SSGA Active Trust",
+        "etf_name": "My2031 Corporate Bond ETF",
+        "strategy": "Under normal circumstances, SSGA Funds",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-23T01:43:53.314915+00:00",
+    "form_type": "485BPOS",
+    "cik": "0000826686",
+    "company_name": "SSGA FUNDS",
+    "accession_number": "0001193125-26-506959",
+    "filed_date": "2026-12-22",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/826686/000119312526506959/0001193125-26-506959-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/826686/000119312526506959/d54081d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/826686/000119312526506959/d54081d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: SSGA FUNDS\nETF Name: Index Fund Fund\nStrategy: State Street International Stock Selection Fund (the \u201cFund\u201d) seeks to provide long-term capital growth by investing primarily in securities of foreign issuers 6 SSGA Funds State Street International Stock Selection Fund Investment Objective State Street International Stock Selection Fund (the \u201cFund\u201d) seeks to provide long-term capital growth by investing primarily in securities of foreign issuers The Fund uses an ind\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "SSGA FUNDS",
+        "etf_name": "Index Fund Fund",
+        "strategy": "State Street International Stock Selection Fund (the \u201cFund\u201d) seeks to provide long-term capital growth by investing primarily in securities of foreign issuers 6 SSGA Funds State Street International Stock Selection Fund Investment Objective State Street International Stock Selection Fund (the \u201cFund\u201d) seeks to provide long-term capital growth by investing primarily in securities of foreign issuers The Fund uses an ind",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-12-22T21:31:53.969825+00:00",
     "form_type": "485APOS",
     "cik": "0001771146",
@@ -14413,93 +14500,6 @@
         "filer": "Elevation Series Trust",
         "etf_name": "Vulcan Value Partners ETF FUND",
         "strategy": "of the Fund The Fund seeks to achieve long-term capital appreciation by purchasing securities primarily in publicly traded large-cap companies that Vulcan Value Partners, LLC (\u201cVulcan\u201d or the \u201cAdviser\u201d), the Fund\u2019s investment adviser, believes to be both undervalued and possessing a quality that gives a company a non-temporary advantage over their peers (or a \u201cSustainable Competitive Advantage\u201d) The Fund considers la",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-06T23:30:18.090757+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001040674",
-    "company_name": "Yorkville America Investment Trust",
-    "accession_number": "0001040674-26-000212",
-    "filed_date": "2026-11-06",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1040674/000104067426000212/0001040674-26-000212-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1040674/000104067426000212/ck0001040674-20261106.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1040674/000104067426000212/ck0001040674-20261106.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Yorkville America Investment Trust\nETF Name: Ether Strategic Momentum Index ETF\nStrategy: by investing directly in BTC and ETH through the YA MarketVector Bitcoin and Ether Strategic Momentum Index (Cayman) Portfolio S.P The Fund will invest directly (and not through the BTC & ETH Subsidiary) at least 40% of its total assets in \u201cinvestment securities\u201d as such term is defined in the 1940 Act, including shares of Reference ETFs\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Yorkville America Investment Trust",
-        "etf_name": "Ether Strategic Momentum Index ETF",
-        "strategy": "by investing directly in BTC and ETH through the YA MarketVector Bitcoin and Ether Strategic Momentum Index (Cayman) Portfolio S.P The Fund will invest directly (and not through the BTC & ETH Subsidiary) at least 40% of its total assets in \u201cinvestment securities\u201d as such term is defined in the 1940 Act, including shares of Reference ETFs",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-06T23:30:22.093534+00:00",
-    "form_type": "485APOS",
-    "cik": "0001593547",
-    "company_name": "Advisors' Inner Circle Fund III",
-    "accession_number": "0001398344-26-019724",
-    "filed_date": "2026-11-06",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1593547/000139834426019724/0001398344-26-019724-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1593547/000139834426019724/fp0101678-1_485apos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1593547/000139834426019724/fp0101678-1_485apos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Advisors' Inner Circle Fund III\nETF Name: SCHRODERS GLOBAL AUTOCALLABLE BASKET INCOME ETF\nStrategy: The Fund is an exchange-traded fund (\u201cETF\u201d) that seeks to generate monthly income by obtaining exposure to multiple laddered portfolios (\u201cLaddered Portfolios\u201d) of synthetic autocallable structured notes (\u201cAutocallable Structures\u201d)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Advisors' Inner Circle Fund III",
-        "etf_name": "SCHRODERS GLOBAL AUTOCALLABLE BASKET INCOME ETF",
-        "strategy": "The Fund is an exchange-traded fund (\u201cETF\u201d) that seeks to generate monthly income by obtaining exposure to multiple laddered portfolios (\u201cLaddered Portfolios\u201d) of synthetic autocallable structured notes (\u201cAutocallable Structures\u201d)",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-06T23:30:24.378109+00:00",
-    "form_type": "485APOS",
-    "cik": "0001928561",
-    "company_name": "Bitwise Funds Trust",
-    "accession_number": "0001213900-26-116969",
-    "filed_date": "2026-11-06",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1928561/000121390026116969/0001213900-26-116969-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1928561/000121390026116969/ea0311104-01_485apos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1928561/000121390026116969/ea0311104-01_485apos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Bitwise Funds Trust\nETF Name: Bitwise AI Drug Discovery ETF\nStrategy: 11 Additional Risks of Investing in the Fund 11\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Bitwise Funds Trust",
-        "etf_name": "Bitwise AI Drug Discovery ETF",
-        "strategy": "11 Additional Risks of Investing in the Fund 11",
         "is_alert_worthy": "LOW"
       }
     ],
