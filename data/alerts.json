@@ -1,5 +1,63 @@
 [
   {
+    "created_at": "2026-12-30T16:08:13.449045+00:00",
+    "form_type": "485APOS",
+    "cik": "0002043390",
+    "company_name": "Tidal Trust IV",
+    "accession_number": "0001999371-26-028824",
+    "filed_date": "2026-12-30",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/2043390/000199937126028824/0001999371-26-028824-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/2043390/000199937126028824/signal-485apos_123026.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/2043390/000199937126028824/signal-485apos_123026.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Tidal Trust IV\nETF Name: SIGNAL Deepfocus Cybersecurity ETF\nStrategy: The Fund\u2019s investment objective is to seek capital appreciation Although your actual costs may be higher or lower, based on these assumptions your costs would be: 1 Year 3 Years $[ ] $[ ] Portfolio Turnover The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Tidal Trust IV",
+        "etf_name": "SIGNAL Deepfocus Cybersecurity ETF",
+        "strategy": "The Fund\u2019s investment objective is to seek capital appreciation Although your actual costs may be higher or lower, based on these assumptions your costs would be: 1 Year 3 Years $[ ] $[ ] Portfolio Turnover The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio)",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T16:09:10.462019+00:00",
+    "form_type": "485BPOS",
+    "cik": "0000831114",
+    "company_name": "RBB FUND, INC.",
+    "accession_number": "0001398344-26-022444",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/831114/000139834426022444/0001398344-26-022444-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/831114/000139834426022444/fp0101877-1_485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/831114/000139834426022444/fp0101877-1_485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: RBB FUND, INC\nETF Name: FUND INFORMATION More Information About Fund\nStrategy: However, as a matter of policy, the Fund would not materially change its investment objective without informing shareholders at least 60 days in advance of any such change\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "RBB FUND, INC",
+        "etf_name": "FUND INFORMATION More Information About Fund",
+        "strategy": "However, as a matter of policy, the Fund would not materially change its investment objective without informing shareholders at least 60 days in advance of any such change",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-12-30T01:24:18.733266+00:00",
     "form_type": "485BPOS",
     "cik": "0001829774",
@@ -14440,64 +14498,6 @@
         "filer": "FIDELITY CHARLES STREET TRUST",
         "etf_name": "Health Savings Index Fund",
         "strategy": "Investing in Fidelity's Central funds (specialized investment vehicles used by Fidelity \u00ae funds to invest in particular security types or investment disciplines) and Fidelity's exchange-traded funds consistent with the asset classes discussed above",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-23T20:12:07.626742+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000275309",
-    "company_name": "FIDELITY CAPITAL TRUST",
-    "accession_number": "0000275309-26-000057",
-    "filed_date": "2026-11-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530926000057/0000275309-26-000057-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/275309/000027530926000057/filing13582.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530926000057/filing13582.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: FIDELITY CAPITAL TRUST\nETF Name: Stock Selector Fund\nStrategy: Fidelity\u00ae Stock Selector Fund seeks capital growth\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "FIDELITY CAPITAL TRUST",
-        "etf_name": "Stock Selector Fund",
-        "strategy": "Fidelity\u00ae Stock Selector Fund seeks capital growth",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-23T20:12:14.971837+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000035315",
-    "company_name": "FIDELITY SALEM STREET TRUST",
-    "accession_number": "0000035315-26-000879",
-    "filed_date": "2026-11-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000879/0000035315-26-000879-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/35315/000003531526000879/filing13580.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000879/filing13580.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: FIDELITY SALEM STREET TRUST\nETF Name: Strategic Real Return Fund\nStrategy: A higher portfolio turnover rate may indicate higher transaction costs and may result in higher taxes when fund shares are held in a taxable account For every $10,000 you invested, here's how much you would pay in total expenses if you sell all of your shares at the end of each time period indicated: 1 year $ 72 3 years $ 233 5 years $ 410 10 years $ 924 Portfolio Turnover The fund pays transaction costs, such as com\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "FIDELITY SALEM STREET TRUST",
-        "etf_name": "Strategic Real Return Fund",
-        "strategy": "A higher portfolio turnover rate may indicate higher transaction costs and may result in higher taxes when fund shares are held in a taxable account For every $10,000 you invested, here's how much you would pay in total expenses if you sell all of your shares at the end of each time period indicated: 1 year $ 72 3 years $ 233 5 years $ 410 10 years $ 924 Portfolio Turnover The fund pays transaction costs, such as com",
         "is_alert_worthy": "LOW"
       }
     ],
