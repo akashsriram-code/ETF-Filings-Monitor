@@ -1,5 +1,759 @@
 [
   {
+    "created_at": "2026-12-30T01:24:18.733266+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001829774",
+    "company_name": "James Alpha Funds Trust",
+    "accession_number": "0001580642-26-008731",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1829774/000158064226008731/0001580642-26-008731-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1829774/000158064226008731/easterly-485b.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1829774/000158064226008731/easterly-485b.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: James Alpha Funds Trust\nETF Name: EASTERLY HEDGED EQUITY FUND\nStrategy: of the Easterly Snow Long/Short Opportunity Fund (the \u201cLong/Short Opportunity Fund\u201d or the \u201cFund\u201d) is long-term capital appreciation and protection of investment principal. See \u201cChoosing a Share Class - Class A Shares.\u201d (2) Acquired Fund\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "James Alpha Funds Trust",
+        "etf_name": "EASTERLY HEDGED EQUITY FUND",
+        "strategy": "of the Easterly Snow Long/Short Opportunity Fund (the \u201cLong/Short Opportunity Fund\u201d or the \u201cFund\u201d) is long-term capital appreciation and protection of investment principal. See \u201cChoosing a Share Class - Class A Shares.\u201d (2) Acquired Fund",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:24:21.921224+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001484018",
+    "company_name": "Spinnaker ETF Series",
+    "accession_number": "0001999371-26-028770",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1484018/000199937126028770/0001999371-26-028770-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1484018/000199937126028770/euad-485bpos_122926.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1484018/000199937126028770/euad-485bpos_122926.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Spinnaker ETF Series\nETF Name: Unknown\nStrategy: Fund Investment Objective Select STOXX Europe Aerospace & Defense ETF Seeks to provide investment results that, before\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Spinnaker ETF Series",
+        "etf_name": "Unknown",
+        "strategy": "Fund Investment Objective Select STOXX Europe Aerospace & Defense ETF Seeks to provide investment results that, before",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:24:26.169675+00:00",
+    "form_type": "485BPOS",
+    "cik": "0002065379",
+    "company_name": "Man ETF Series Trust",
+    "accession_number": "0001193125-26-513660",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/2065379/000119312526513660/0001193125-26-513660-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/2065379/000119312526513660/d21676d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/2065379/000119312526513660/d21676d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Man ETF Series Trust\nETF Name: Tax Information Fund\nStrategy: by investing in two complementary investment strategies: an active, trend-following strategy (the \u201cTrend-Following Strategy\u201d) and an equity strategy (the \u201cEquity Strategy\u201d)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Man ETF Series Trust",
+        "etf_name": "Tax Information Fund",
+        "strategy": "by investing in two complementary investment strategies: an active, trend-following strategy (the \u201cTrend-Following Strategy\u201d) and an equity strategy (the \u201cEquity Strategy\u201d)",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:24:30.290699+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001873280",
+    "company_name": "Strategic Trust",
+    "accession_number": "0001213900-26-133621",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1873280/000121390026133621/0001213900-26-133621-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1873280/000121390026133621/ea0316551-01_485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1873280/000121390026133621/ea0316551-01_485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Strategic Trust\nETF Name: None Annual Fund\nStrategy: When the Fund holds a significant portion of assets in cash and cash equivalents, it may not meet its investment objective Under normal circumstances, the Fund invests at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in equity securities of companies that Running Oak Capital, LLC (\u201cRunning Oak\u201d or the \u201cAdviser\u201d), the Fund\u2019s investment adviser, believes to exhibit growth chara\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Strategic Trust",
+        "etf_name": "None Annual Fund",
+        "strategy": "When the Fund holds a significant portion of assets in cash and cash equivalents, it may not meet its investment objective Under normal circumstances, the Fund invests at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in equity securities of companies that Running Oak Capital, LLC (\u201cRunning Oak\u201d or the \u201cAdviser\u201d), the Fund\u2019s investment adviser, believes to exhibit growth chara",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:24:33.013252+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001771146",
+    "company_name": "ETF Opportunities Trust",
+    "accession_number": "0001771146-26-002629",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626002629/0001771146-26-002629-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1771146/000177114626002629/ck0001771146-20261229.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626002629/ck0001771146-20261229.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: ETF Opportunities Trust\nETF Name: Long ETF Each Fund\nStrategy: and the Fund\u2019s performance for periods greater than a trading day will be the result of each day's returns compounded over the period, which is very likely to differ from an underlying security\u2019s\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "ETF Opportunities Trust",
+        "etf_name": "Long ETF Each Fund",
+        "strategy": "and the Fund\u2019s performance for periods greater than a trading day will be the result of each day's returns compounded over the period, which is very likely to differ from an underlying security\u2019s",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:24:45.616459+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001667919",
+    "company_name": "FIRST TRUST EXCHANGE-TRADED FUND VIII",
+    "accession_number": "0001445546-26-009840",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626009840/0001445546-26-009840-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1667919/000144554626009840/ft-20260831.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626009840/ft-20260831.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: FIRST TRUST EXCHANGE-TRADED FUND VIII\nETF Name: VIII Prospectus First Trust Income Opportunities ETF\nStrategy: Principal Investment Strategies Under normal market conditions, the Fund seeks to achieve its investment objectives by investing in a portfolio of closed-end investment companies ( \"closed-end funds\" ) and exchange-traded funds ( \"ETFs\" ) that are listed and traded in the United States on registered exchanges The model delivers a universe of possible investments, from which the investment advisor, after performing fu\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "FIRST TRUST EXCHANGE-TRADED FUND VIII",
+        "etf_name": "VIII Prospectus First Trust Income Opportunities ETF",
+        "strategy": "Principal Investment Strategies Under normal market conditions, the Fund seeks to achieve its investment objectives by investing in a portfolio of closed-end investment companies ( \"closed-end funds\" ) and exchange-traded funds ( \"ETFs\" ) that are listed and traded in the United States on registered exchanges The model delivers a universe of possible investments, from which the investment advisor, after performing fu",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:24:53.908720+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001350487",
+    "company_name": "WisdomTree Trust",
+    "accession_number": "0001214659-26-015884",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015884/0001214659-26-015884-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1350487/000121465926015884/pea1018121726485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015884/pea1018121726485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: WisdomTree Trust\nETF Name: WisdomTree Fixed Income ETFs WisdomTree Emerging Markets Corporate Bond Fund\nStrategy: Dollar Bullish Fund Investment Objective The WisdomTree Bloomberg U.S\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "WisdomTree Trust",
+        "etf_name": "WisdomTree Fixed Income ETFs WisdomTree Emerging Markets Corporate Bond Fund",
+        "strategy": "Dollar Bullish Fund Investment Objective The WisdomTree Bloomberg U.S",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:24:58.420990+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001829774",
+    "company_name": "James Alpha Funds Trust",
+    "accession_number": "0001580642-26-008730",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1829774/000158064226008730/0001580642-26-008730-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1829774/000158064226008730/jafteasterly-rocmuni_485b.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1829774/000158064226008730/jafteasterly-rocmuni_485b.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: James Alpha Funds Trust\nETF Name: Unknown\nStrategy: As a result, the Fund is no longer actively pursuing its investment objective and will deviate from its stated investment strategies, policies, and restrictions in order to facilitate the orderly disposition of its remaining portfolio holdings As a result, the Fund is no longer actively pursuing its investment objective and will deviate from its stated investment strategies, policies, and restrictions in order to fac\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "James Alpha Funds Trust",
+        "etf_name": "Unknown",
+        "strategy": "As a result, the Fund is no longer actively pursuing its investment objective and will deviate from its stated investment strategies, policies, and restrictions in order to facilitate the orderly disposition of its remaining portfolio holdings As a result, the Fund is no longer actively pursuing its investment objective and will deviate from its stated investment strategies, policies, and restrictions in order to fac",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:25:03.138767+00:00",
+    "form_type": "485BPOS",
+    "cik": "0000778206",
+    "company_name": "SHELTON FUNDS",
+    "accession_number": "0001999371-26-028743",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/778206/000199937126028743/0001999371-26-028743-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/778206/000199937126028743/shelton-485bpos_010127.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/778206/000199937126028743/shelton-485bpos_010127.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: SHELTON FUNDS\nETF Name: GREEN CALIFORNIA TAX-FREE INCOME FUND\nStrategy: The Fund\u2019s investment objective is to attempt to replicate the total return of the U.S The S&P 500 Index Fund seeks to provide investment results that correspond to the total return of common stocks publicly traded in the United States, as represented by the Standard & Poor\u2019s 500 Composite Stock Price Index\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "SHELTON FUNDS",
+        "etf_name": "GREEN CALIFORNIA TAX-FREE INCOME FUND",
+        "strategy": "The Fund\u2019s investment objective is to attempt to replicate the total return of the U.S The S&P 500 Index Fund seeks to provide investment results that correspond to the total return of common stocks publicly traded in the United States, as represented by the Standard & Poor\u2019s 500 Composite Stock Price Index",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:25:07.020505+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001040674",
+    "company_name": "Yorkville America Investment Trust",
+    "accession_number": "0001040674-26-000256",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1040674/000104067426000256/0001040674-26-000256-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1040674/000104067426000256/ck0001040674-20261229.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1040674/000104067426000256/ck0001040674-20261229.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Yorkville America Investment Trust\nETF Name: Truth Social God Bless America ETF\nStrategy: The Truth Social God Bless America ETF (the \u201cFund\u201d) seeks capital appreciation The Predecessor Fund had an investment objective and investment strategies that were, substantially similar to those of the Fund The Fund is an actively-managed exchange-traded fund (\u201cETF\u201d)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Yorkville America Investment Trust",
+        "etf_name": "Truth Social God Bless America ETF",
+        "strategy": "The Truth Social God Bless America ETF (the \u201cFund\u201d) seeks capital appreciation The Predecessor Fund had an investment objective and investment strategies that were, substantially similar to those of the Fund The Fund is an actively-managed exchange-traded fund (\u201cETF\u201d)",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:25:11.599593+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001736078",
+    "company_name": "Symmetry Panoramic Trust",
+    "accession_number": "0001398344-26-022417",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1736078/000139834426022417/0001398344-26-022417-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1736078/000139834426022417/fp0102001-1_485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1736078/000139834426022417/fp0102001-1_485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Symmetry Panoramic Trust\nETF Name: The risk of owning an Underlying Fund\nStrategy: are directly related to the performance of the Underlying Funds in which it invests When the Fund invests in other investment companies, including ETFs, it will bear additional expenses based on its pro rata share of the other investment company\u2019s operating expenses, including the management fees of the Underlying Fund in addition to those paid by the Fund\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Symmetry Panoramic Trust",
+        "etf_name": "The risk of owning an Underlying Fund",
+        "strategy": "are directly related to the performance of the Underlying Funds in which it invests When the Fund invests in other investment companies, including ETFs, it will bear additional expenses based on its pro rata share of the other investment company\u2019s operating expenses, including the management fees of the Underlying Fund in addition to those paid by the Fund",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:25:32.214064+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001667919",
+    "company_name": "FIRST TRUST EXCHANGE-TRADED FUND VIII",
+    "accession_number": "0001445546-26-009838",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626009838/0001445546-26-009838-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1667919/000144554626009838/ft-20260831.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626009838/ft-20260831.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: FIRST TRUST EXCHANGE-TRADED FUND VIII\nETF Name: Unknown\nStrategy: There can be no guarantee that the Fund will be successful in its strategy to buffer against Underlying ETF losses if the Underlying ETF decreases over the Target Outcome Period by 10% or less The Fund\u2019s strategy seeks to deliver returns (before\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "FIRST TRUST EXCHANGE-TRADED FUND VIII",
+        "etf_name": "Unknown",
+        "strategy": "There can be no guarantee that the Fund will be successful in its strategy to buffer against Underlying ETF losses if the Underlying ETF decreases over the Target Outcome Period by 10% or less The Fund\u2019s strategy seeks to deliver returns (before",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:25:39.135339+00:00",
+    "form_type": "485BPOS",
+    "cik": "0000822977",
+    "company_name": "GOLDMAN SACHS TRUST",
+    "accession_number": "0001193125-26-513296",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526513296/0001193125-26-513296-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/822977/000119312526513296/d185375d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/822977/000119312526513296/d185375d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: GOLDMAN SACHS TRUST\nETF Name: Unknown\nStrategy: of the Fund will be achieved. The following risks include the\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "GOLDMAN SACHS TRUST",
+        "etf_name": "Unknown",
+        "strategy": "of the Fund will be achieved. The following risks include the",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:25:41.952627+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001970751",
+    "company_name": "Advisor Managed Portfolios",
+    "accession_number": "0000894189-26-035418",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1970751/000089418926035418/0000894189-26-035418-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1970751/000089418926035418/ck0001970751-20261229.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1970751/000089418926035418/ck0001970751-20261229.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Advisor Managed Portfolios\nETF Name: Staff comments with respect to the registration of the Bramshill PowerIncome ETF\nStrategy: The Bramshill PowerIncome ETF (the \u201cFund\u201d) seeks to maximize current income and long-term capital appreciation and Principal Risks 12 Disclosure of Portfolio Holdings 23\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Advisor Managed Portfolios",
+        "etf_name": "Staff comments with respect to the registration of the Bramshill PowerIncome ETF",
+        "strategy": "The Bramshill PowerIncome ETF (the \u201cFund\u201d) seeks to maximize current income and long-term capital appreciation and Principal Risks 12 Disclosure of Portfolio Holdings 23",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:25:59.491622+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001667919",
+    "company_name": "FIRST TRUST EXCHANGE-TRADED FUND VIII",
+    "accession_number": "0001445546-26-009836",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626009836/0001445546-26-009836-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1667919/000144554626009836/ft-20260831.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626009836/ft-20260831.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: FIRST TRUST EXCHANGE-TRADED FUND VIII\nETF Name: Unknown\nStrategy: There can be no guarantee that the Fund will be successful in its strategy to buffer against Underlying ETF losses if the Underlying ETF decreases over the Target Outcome Period by 15% or less The Fund\u2019s strategy seeks to deliver returns (before\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "FIRST TRUST EXCHANGE-TRADED FUND VIII",
+        "etf_name": "Unknown",
+        "strategy": "There can be no guarantee that the Fund will be successful in its strategy to buffer against Underlying ETF losses if the Underlying ETF decreases over the Target Outcome Period by 15% or less The Fund\u2019s strategy seeks to deliver returns (before",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:26:11.915069+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001667919",
+    "company_name": "FIRST TRUST EXCHANGE-TRADED FUND VIII",
+    "accession_number": "0001445546-26-009834",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626009834/0001445546-26-009834-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1667919/000144554626009834/ft-20260831.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626009834/ft-20260831.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: FIRST TRUST EXCHANGE-TRADED FUND VIII\nETF Name: Unknown\nStrategy: There can be no guarantee that the Fund will be successful in its strategy to buffer against Underlying ETF losses if the Underlying ETF decreases over the Target Outcome Period by 15% or less The Fund\u2019s strategy seeks to deliver returns (before\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "FIRST TRUST EXCHANGE-TRADED FUND VIII",
+        "etf_name": "Unknown",
+        "strategy": "There can be no guarantee that the Fund will be successful in its strategy to buffer against Underlying ETF losses if the Underlying ETF decreases over the Target Outcome Period by 15% or less The Fund\u2019s strategy seeks to deliver returns (before",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:26:17.166882+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001882879",
+    "company_name": "Goldman Sachs ETF Trust II",
+    "accession_number": "0001193125-26-513275",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1882879/000119312526513275/0001193125-26-513275-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1882879/000119312526513275/d90335d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1882879/000119312526513275/d90335d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Goldman Sachs ETF Trust II\nETF Name: Total International Equity ETF\nStrategy: The percentage of the portfolio exposed to any asset class, country or geographic region will vary from time to time as the weightings of the securities within the Index change, and the Fund may not be invested in each asset class, country or geographic region at all times Given the Fund\u2019s investment objective of attempting to track the Index, the Fund does not follow traditional methods of active investment\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Goldman Sachs ETF Trust II",
+        "etf_name": "Total International Equity ETF",
+        "strategy": "The percentage of the portfolio exposed to any asset class, country or geographic region will vary from time to time as the weightings of the securities within the Index change, and the Fund may not be invested in each asset class, country or geographic region at all times Given the Fund\u2019s investment objective of attempting to track the Index, the Fund does not follow traditional methods of active investment",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:26:21.387852+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001479026",
+    "company_name": "Goldman Sachs ETF Trust",
+    "accession_number": "0001193125-26-513273",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513273/0001193125-26-513273-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1479026/000119312526513273/d117109d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513273/d117109d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Goldman Sachs ETF Trust\nETF Name: Investment Management Approach INVESTMENT OBJECTIVE The Goldman Sachs Securitized Income ETF\nStrategy: are described in the Fund\u2019s Summary\u2014Principal Investment Strategies and Investment\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Goldman Sachs ETF Trust",
+        "etf_name": "Investment Management Approach INVESTMENT OBJECTIVE The Goldman Sachs Securitized Income ETF",
+        "strategy": "are described in the Fund\u2019s Summary\u2014Principal Investment Strategies and Investment",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:26:42.388511+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001667919",
+    "company_name": "FIRST TRUST EXCHANGE-TRADED FUND VIII",
+    "accession_number": "0001445546-26-009832",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626009832/0001445546-26-009832-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1667919/000144554626009832/ft-20260831.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626009832/ft-20260831.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: FIRST TRUST EXCHANGE-TRADED FUND VIII\nETF Name: Unknown\nStrategy: There can be no guarantee that the Fund will be successful in its strategy to buffer against Underlying ETF losses if the Underlying ETF decreases over the Target Outcome Period by 10% or less The Fund\u2019s strategy seeks to deliver returns (before\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "FIRST TRUST EXCHANGE-TRADED FUND VIII",
+        "etf_name": "Unknown",
+        "strategy": "There can be no guarantee that the Fund will be successful in its strategy to buffer against Underlying ETF losses if the Underlying ETF decreases over the Target Outcome Period by 10% or less The Fund\u2019s strategy seeks to deliver returns (before",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:26:47.438237+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001479026",
+    "company_name": "Goldman Sachs ETF Trust",
+    "accession_number": "0001193125-26-513268",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513268/0001193125-26-513268-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1479026/000119312526513268/d118673d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513268/d118673d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Goldman Sachs ETF Trust\nETF Name: Goldman Sachs Data Enhanced International Equity ETF\nStrategy: are described in the Fund\u2019s Summary\u2014Principal Investment Strategies and Investment\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Goldman Sachs ETF Trust",
+        "etf_name": "Goldman Sachs Data Enhanced International Equity ETF",
+        "strategy": "are described in the Fund\u2019s Summary\u2014Principal Investment Strategies and Investment",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:26:53.077826+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001479026",
+    "company_name": "Goldman Sachs ETF Trust",
+    "accession_number": "0001193125-26-513266",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513266/0001193125-26-513266-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1479026/000119312526513266/d189756d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513266/d189756d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Goldman Sachs ETF Trust\nETF Name: PRINCIPAL INVESTMENT STRATEGIES Goldman Sachs MSCI World Private Equity Return Tracker ETF\nStrategy: The Fund seeks to provide investment results that closely correspond, before\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Goldman Sachs ETF Trust",
+        "etf_name": "PRINCIPAL INVESTMENT STRATEGIES Goldman Sachs MSCI World Private Equity Return Tracker ETF",
+        "strategy": "The Fund seeks to provide investment results that closely correspond, before",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:26:57.502063+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001479026",
+    "company_name": "Goldman Sachs ETF Trust",
+    "accession_number": "0001193125-26-513264",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513264/0001193125-26-513264-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1479026/000119312526513264/d133357d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513264/d133357d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Goldman Sachs ETF Trust\nETF Name: Goldman Sachs Growth Opportunities ETF\nStrategy: The Goldman Sachs Growth Opportunities ETF (the \u201cFund\u201d) seeks long-term growth of capital The Fund seeks to achieve its investment objective by investing, under normal circumstances, in companies that are considered by Goldman Sachs Asset Management, L.P\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Goldman Sachs ETF Trust",
+        "etf_name": "Goldman Sachs Growth Opportunities ETF",
+        "strategy": "The Goldman Sachs Growth Opportunities ETF (the \u201cFund\u201d) seeks long-term growth of capital The Fund seeks to achieve its investment objective by investing, under normal circumstances, in companies that are considered by Goldman Sachs Asset Management, L.P",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:27:02.723967+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001479026",
+    "company_name": "Goldman Sachs ETF Trust",
+    "accession_number": "0001193125-26-513261",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513261/0001193125-26-513261-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1479026/000119312526513261/d147267d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513261/d147267d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Goldman Sachs ETF Trust\nETF Name: Investment Management Approach INVESTMENT OBJECTIVE Each Fund\nStrategy: Each Fund seeks long-term growth of capital Each Fund\u2019s investment objective may be changed without shareholder approval upon 60 days\u2019 notice\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Goldman Sachs ETF Trust",
+        "etf_name": "Investment Management Approach INVESTMENT OBJECTIVE Each Fund",
+        "strategy": "Each Fund seeks long-term growth of capital Each Fund\u2019s investment objective may be changed without shareholder approval upon 60 days\u2019 notice",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:27:07.587724+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001479026",
+    "company_name": "Goldman Sachs ETF Trust",
+    "accession_number": "0001193125-26-513258",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513258/0001193125-26-513258-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1479026/000119312526513258/d193939d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513258/d193939d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Goldman Sachs ETF Trust\nETF Name: Investment Objective The Goldman Sachs Dynamic California Municipal Income ETF\nStrategy: The Goldman Sachs Dynamic California Municipal Income ETF (the \u201cFund\u201d) seeks a high level of current income that is exempt from regular federal income tax and California personal income tax Although your actual costs may be higher or lower, based on these assumptions your costs would be: 1 Year 3 Years 5 Years 10 Years $ 31 $ 107 $ 191 $ 438 Portfolio Turnover The Fund may pay transaction costs when it buys and sells\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Goldman Sachs ETF Trust",
+        "etf_name": "Investment Objective The Goldman Sachs Dynamic California Municipal Income ETF",
+        "strategy": "The Goldman Sachs Dynamic California Municipal Income ETF (the \u201cFund\u201d) seeks a high level of current income that is exempt from regular federal income tax and California personal income tax Although your actual costs may be higher or lower, based on these assumptions your costs would be: 1 Year 3 Years 5 Years 10 Years $ 31 $ 107 $ 191 $ 438 Portfolio Turnover The Fund may pay transaction costs when it buys and sells",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:27:11.235867+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001479026",
+    "company_name": "Goldman Sachs ETF Trust",
+    "accession_number": "0001193125-26-513240",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513240/0001193125-26-513240-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1479026/000119312526513240/d25295d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513240/d25295d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Goldman Sachs ETF Trust\nETF Name: Emerging Markets Equity ETF\nStrategy: The percentage of the portfolio exposed to any asset class, country or geographic region will vary from time to time as the weightings of the securities within the Index change, and the Fund may not be invested in each asset class, country or geographic region at all times Given the Fund\u2019s investment objective of attempting to track the Index, the Fund does not follow traditional methods of active investment\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Goldman Sachs ETF Trust",
+        "etf_name": "Emerging Markets Equity ETF",
+        "strategy": "The percentage of the portfolio exposed to any asset class, country or geographic region will vary from time to time as the weightings of the securities within the Index change, and the Fund may not be invested in each asset class, country or geographic region at all times Given the Fund\u2019s investment objective of attempting to track the Index, the Fund does not follow traditional methods of active investment",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-30T01:27:16.261280+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001479026",
+    "company_name": "Goldman Sachs ETF Trust",
+    "accession_number": "0001193125-26-513236",
+    "filed_date": "2026-12-29",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513236/0001193125-26-513236-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1479026/000119312526513236/d168352d485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526513236/d168352d485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Goldman Sachs ETF Trust\nETF Name: Investment Management Approach INVESTMENT OBJECTIVE The Goldman Sachs Core Bond ETF\nStrategy: The Goldman Sachs Core Bond ETF seeks a total return consisting of capital appreciation and income Each Fund\u2019s investment objective may be changed without shareholder approval, upon sixty days\u2019 notice\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Goldman Sachs ETF Trust",
+        "etf_name": "Investment Management Approach INVESTMENT OBJECTIVE The Goldman Sachs Core Bond ETF",
+        "strategy": "The Goldman Sachs Core Bond ETF seeks a total return consisting of capital appreciation and income Each Fund\u2019s investment objective may be changed without shareholder approval, upon sixty days\u2019 notice",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-12-29T20:16:10.696781+00:00",
     "form_type": "485BPOS",
     "cik": "0001479026",
@@ -13744,760 +14498,6 @@
         "filer": "FIDELITY SALEM STREET TRUST",
         "etf_name": "Strategic Real Return Fund",
         "strategy": "A higher portfolio turnover rate may indicate higher transaction costs and may result in higher taxes when fund shares are held in a taxable account For every $10,000 you invested, here's how much you would pay in total expenses if you sell all of your shares at the end of each time period indicated: 1 year $ 72 3 years $ 233 5 years $ 410 10 years $ 924 Portfolio Turnover The fund pays transaction costs, such as com",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-23T20:12:22.392274+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000035331",
-    "company_name": "FIDELITY DESTINY PORTFOLIOS",
-    "accession_number": "0000035331-26-000026",
-    "filed_date": "2026-11-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/35331/000003533126000026/0000035331-26-000026-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/35331/000003533126000026/filing13590.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/35331/000003533126000026/filing13590.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: FIDELITY DESTINY PORTFOLIOS\nETF Name: Diversified Stock Fund\nStrategy: For every $10,000 you invested, here's how much you would pay in total expenses if you sell all of your shares at the end of each time period indicated: 1 year $ 42 3 years $ 132 5 years $ 230 10 years $ 518 Portfolio Turnover The fund pays transaction costs, such as commissions, when it buys and sells securities (or \"turns over\" its portfolio)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "FIDELITY DESTINY PORTFOLIOS",
-        "etf_name": "Diversified Stock Fund",
-        "strategy": "For every $10,000 you invested, here's how much you would pay in total expenses if you sell all of your shares at the end of each time period indicated: 1 year $ 42 3 years $ 132 5 years $ 230 10 years $ 518 Portfolio Turnover The fund pays transaction costs, such as commissions, when it buys and sells securities (or \"turns over\" its portfolio)",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-23T20:12:25.648939+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001742912",
-    "company_name": "Tidal Trust I",
-    "accession_number": "0001999371-26-026062",
-    "filed_date": "2026-11-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1742912/000199937126026062/0001999371-26-026062-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1742912/000199937126026062/vetz-485bpos_112326.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1742912/000199937126026062/vetz-485bpos_112326.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Tidal Trust I\nETF Name: Page Academy Veteran Bond ETF\nStrategy: The Academy Veteran Bond ETF (the \u201cFund\u201d) seeks to generate current income\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Tidal Trust I",
-        "etf_name": "Page Academy Veteran Bond ETF",
-        "strategy": "The Academy Veteran Bond ETF (the \u201cFund\u201d) seeks to generate current income",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-23T20:12:30.120938+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001314414",
-    "company_name": "Northern Lights Fund Trust",
-    "accession_number": "0001580642-26-007849",
-    "filed_date": "2026-11-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1314414/000158064226007849/0001580642-26-007849-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1314414/000158064226007849/changing-parameters_485b.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1314414/000158064226007849/changing-parameters_485b.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Northern Lights Fund Trust\nETF Name: Unknown\nStrategy: Although your actual costs may be higher or lower, based upon these assumptions your costs would be: 1 Year 3 Years 5 Years 10 Years $ 244 $ 751 $ 1,285 $ 2,746 Portfolio Turnover: The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Northern Lights Fund Trust",
-        "etf_name": "Unknown",
-        "strategy": "Although your actual costs may be higher or lower, based upon these assumptions your costs would be: 1 Year 3 Years 5 Years 10 Years $ 244 $ 751 $ 1,285 $ 2,746 Portfolio Turnover: The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio)",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-23T20:12:35.284250+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001592900",
-    "company_name": "EA Series Trust",
-    "accession_number": "0001592900-26-005080",
-    "filed_date": "2026-11-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026005080/0001592900-26-005080-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1592900/000159290026005080/ck0001592900-20261123.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026005080/ck0001592900-20261123.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: EA Series Trust\nETF Name: PRINCIPAL INVESTMENT STRATEGIES The Altrius Global Dividend ETF\nStrategy: If the Fund is selling investments or experiencing net subscriptions during those periods, the Fund could have a significant cash position, which could adversely impact the Fund\u2019s The Fund\u2019s investment objective is a non-fundamental investment policy and may be changed without a vote of shareholders upon prior written notice to shareholders Investments in securities and instruments traded in developing or emerging ma\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "EA Series Trust",
-        "etf_name": "PRINCIPAL INVESTMENT STRATEGIES The Altrius Global Dividend ETF",
-        "strategy": "If the Fund is selling investments or experiencing net subscriptions during those periods, the Fund could have a significant cash position, which could adversely impact the Fund\u2019s The Fund\u2019s investment objective is a non-fundamental investment policy and may be changed without a vote of shareholders upon prior written notice to shareholders Investments in securities and instruments traded in developing or emerging ma",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:24:45.052028+00:00",
-    "form_type": "485APOS",
-    "cik": "0001100663",
-    "company_name": "iSHARES TRUST",
-    "accession_number": "0001193125-26-470528",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526470528/0001193125-26-470528-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1100663/000119312526470528/d552068d485apos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526470528/d552068d485apos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Unknown\nETF Name: Target Buffer ETF\nStrategy: The securities or other assets selected by BFA may result in returns that are inconsistent with the Fund\u2019s investment objective, and the Fund may underperform the market or any relevant benchmark In addition, legislative, regulatory, or tax developments may affect the investment techniques available to BFA in connection with managing the Fund and may adversely affect the ability of the Fund to achieve its investment\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Unknown",
-        "etf_name": "Target Buffer ETF",
-        "strategy": "The securities or other assets selected by BFA may result in returns that are inconsistent with the Fund\u2019s investment objective, and the Fund may underperform the market or any relevant benchmark In addition, legislative, regulatory, or tax developments may affect the investment techniques available to BFA in connection with managing the Fund and may adversely affect the ability of the Fund to achieve its investment",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:24:48.990046+00:00",
-    "form_type": "485APOS",
-    "cik": "0001100663",
-    "company_name": "iSHARES TRUST",
-    "accession_number": "0001193125-26-470498",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526470498/0001193125-26-470498-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1100663/000119312526470498/d182007d485apos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526470498/d182007d485apos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Unknown\nETF Name: Laddered Max Buffer ETF The iShares Large Cap Laddered Max Buffer ETF\nStrategy: The securities or other assets selected by BFA may result in returns that are inconsistent with the Fund\u2019s investment objective, and the Fund may underperform the market or any relevant benchmark In addition, legislative, regulatory, or tax developments may affect the investment techniques available to BFA in connection with managing the Fund and may adversely affect the ability of the Fund to achieve its investment\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Unknown",
-        "etf_name": "Laddered Max Buffer ETF The iShares Large Cap Laddered Max Buffer ETF",
-        "strategy": "The securities or other assets selected by BFA may result in returns that are inconsistent with the Fund\u2019s investment objective, and the Fund may underperform the market or any relevant benchmark In addition, legislative, regulatory, or tax developments may affect the investment techniques available to BFA in connection with managing the Fund and may adversely affect the ability of the Fund to achieve its investment",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:24:53.710532+00:00",
-    "form_type": "485APOS",
-    "cik": "0001100663",
-    "company_name": "iSHARES TRUST",
-    "accession_number": "0001193125-26-470484",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526470484/0001193125-26-470484-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1100663/000119312526470484/d161364d485apos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526470484/d161364d485apos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Unknown\nETF Name: Target Buffer ETF\nStrategy: The securities or other assets selected by BFA may result in returns that are inconsistent with the Fund\u2019s investment objective, and the Fund may underperform the market or any relevant benchmark In addition, legislative, regulatory, or tax developments may affect the investment techniques available to BFA in connection with managing the Fund and may adversely affect the ability of the Fund to achieve its investment\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Unknown",
-        "etf_name": "Target Buffer ETF",
-        "strategy": "The securities or other assets selected by BFA may result in returns that are inconsistent with the Fund\u2019s investment objective, and the Fund may underperform the market or any relevant benchmark In addition, legislative, regulatory, or tax developments may affect the investment techniques available to BFA in connection with managing the Fund and may adversely affect the ability of the Fund to achieve its investment",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:01.998606+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000318531",
-    "company_name": "PRUDENTIAL JENNISON SMALL CO FUND, INC.",
-    "accession_number": "0000318531-26-000006",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/318531/000031853126000006/0000318531-26-000006-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/318531/000031853126000006/f46743d1.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/318531/000031853126000006/f46743d1.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: PRUDENTIAL JENNISON SMALL CO FUND, INC\nETF Name: To reduce Fund\nStrategy: PGIM Jennison Small Company Fund PROSPECTUS \u2014 November 27, 2026 INVESTMENT OBJECTIVE Capital growth PGIM JENNISON SMALL COMPANY FUND A: PGOAX C: PSCCX R: JSCRX Z: PSCZX R2: PSCHX R4: PSCJX R6: PJSQX The Securities and Exchange Commission (\u201cSEC\u201d) has not approved or disapproved the Fund's shares, nor has the SEC determined that this prospectus is complete or accurate\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "PRUDENTIAL JENNISON SMALL CO FUND, INC",
-        "etf_name": "To reduce Fund",
-        "strategy": "PGIM Jennison Small Company Fund PROSPECTUS \u2014 November 27, 2026 INVESTMENT OBJECTIVE Capital growth PGIM JENNISON SMALL COMPANY FUND A: PGOAX C: PSCCX R: JSCRX Z: PSCZX R2: PSCHX R4: PSCJX R6: PJSQX The Securities and Exchange Commission (\u201cSEC\u201d) has not approved or disapproved the Fund's shares, nor has the SEC determined that this prospectus is complete or accurate",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:07.562150+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000887991",
-    "company_name": "PRUDENTIAL INVESTMENT PORTFOLIOS 8",
-    "accession_number": "0000887991-26-000010",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/887991/000088799126000010/0000887991-26-000010-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/887991/000088799126000010/f46741d1.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/887991/000088799126000010/f46741d1.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: PRUDENTIAL INVESTMENT PORTFOLIOS 8\nETF Name: Prudential Mutual Fund Services LLC P.O. To reduce Fund\nStrategy: Provide investment results that correspond to the price and yield\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "PRUDENTIAL INVESTMENT PORTFOLIOS 8",
-        "etf_name": "Prudential Mutual Fund Services LLC P.O. To reduce Fund",
-        "strategy": "Provide investment results that correspond to the price and yield",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:14.812341+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000949512",
-    "company_name": "PRUDENTIAL INVESTMENT PORTFOLIOS, INC.",
-    "accession_number": "0000949512-26-000034",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/949512/000094951226000034/0000949512-26-000034-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/949512/000094951226000034/f46740d1.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/949512/000094951226000034/f46740d1.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: PRUDENTIAL INVESTMENT PORTFOLIOS, INC\nETF Name: To reduce Fund\nStrategy: To reduce Fund expenses, we may send or make available one annual shareholder report, one semi-annual shareholder report and one summary prospectus per household, unless you instruct us or your financial intermediary otherwise. To reduce Fund expenses, we may send or make available one annual shareholder report, one semi-annual shareholder report and one summary prospectus per household, unless you instruct us or you...\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "PRUDENTIAL INVESTMENT PORTFOLIOS, INC",
-        "etf_name": "To reduce Fund",
-        "strategy": "To reduce Fund expenses, we may send or make available one annual shareholder report, one semi-annual shareholder report and one summary prospectus per household, unless you instruct us or your financial intermediary otherwise. To reduce Fund expenses, we may send or make available one annual shareholder report, one semi-annual shareholder report and one summary prospectus per household, unless you instruct us or you...",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:21.716897+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001804196",
-    "company_name": "BlackRock ETF Trust II",
-    "accession_number": "0001193125-26-470392",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1804196/000119312526470392/0001193125-26-470392-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1804196/000119312526470392/d118499d485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1804196/000119312526470392/d118499d485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: BlackRock ETF Trust II\nETF Name: Prospectus BlackRock ETF Trust\nStrategy: The investment objective of iShares National Municipal Active ETF (the \u201cNational Fund\u201d or the \u201cFund\u201d) is to provide shareholders with as high a level of income exempt from Federal income taxes as is consistent with the investment policies of the Fund\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "BlackRock ETF Trust II",
-        "etf_name": "Prospectus BlackRock ETF Trust",
-        "strategy": "The investment objective of iShares National Municipal Active ETF (the \u201cNational Fund\u201d or the \u201cFund\u201d) is to provide shareholders with as high a level of income exempt from Federal income taxes as is consistent with the investment policies of the Fund",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:30.676599+00:00",
-    "form_type": "485APOS",
-    "cik": "0001319067",
-    "company_name": "360 Funds",
-    "accession_number": "0001999371-26-025932",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1319067/000199937126025932/0001999371-26-025932-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1319067/000199937126025932/ims-485apos_112026.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1319067/000199937126025932/ims-485apos_112026.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Unknown\nETF Name: LLC IMS Capital Value Fund\nStrategy: directly or indirectly through investments in other investment companies (including exchange-traded funds (\u201cETFs\u201d), mutual funds, and closed-end funds) that invest in the securities described above SUMMARY OF THE IMS CAPITAL VALUE FUND 1 SUMMARY OF THE IMS STRATEGIC INCOME FUND 5 INVESTMENT OBJECTIVES, STRATEGIES, RISKS, AND PORTFOLIO HOLDINGS 11\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Unknown",
-        "etf_name": "LLC IMS Capital Value Fund",
-        "strategy": "directly or indirectly through investments in other investment companies (including exchange-traded funds (\u201cETFs\u201d), mutual funds, and closed-end funds) that invest in the securities described above SUMMARY OF THE IMS CAPITAL VALUE FUND 1 SUMMARY OF THE IMS STRATEGIC INCOME FUND 5 INVESTMENT OBJECTIVES, STRATEGIES, RISKS, AND PORTFOLIO HOLDINGS 11",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:34.644157+00:00",
-    "form_type": "485APOS",
-    "cik": "0001388485",
-    "company_name": "FundVantage Trust",
-    "accession_number": "0001829126-26-012703",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1388485/000182912626012703/0001829126-26-012703-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1388485/000182912626012703/fundvantage_485apos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1388485/000182912626012703/fundvantage_485apos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: FundVantage Trust\nETF Name: Unknown\nStrategy: Polen Global Growth ETF (the \u201cFund\u201d) seeks to achieve long-term growth of capital Although your actual costs may be higher or lower, based on these assumptions your costs would be: 1 Year 3 Years 5 Years 10 Years $87 $271 $471 $1,049 1 Portfolio Turnover The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "FundVantage Trust",
-        "etf_name": "Unknown",
-        "strategy": "Polen Global Growth ETF (the \u201cFund\u201d) seeks to achieve long-term growth of capital Although your actual costs may be higher or lower, based on these assumptions your costs would be: 1 Year 3 Years 5 Years 10 Years $87 $271 $471 $1,049 1 Portfolio Turnover The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio)",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:38.171252+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000811030",
-    "company_name": "PROFESSIONALLY MANAGED PORTFOLIOS",
-    "accession_number": "0000894189-26-030950",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/811030/000089418926030950/0000894189-26-030950-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/811030/000089418926030950/ck0000811030-20261120.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/811030/000089418926030950/ck0000811030-20261120.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: PROFESSIONALLY MANAGED PORTFOLIOS\nETF Name: Akre Focus ETF\nStrategy: The Akre Focus ETF (the \u201cFund\u201d) seeks to achieve long-term capital appreciation Although your actual costs may be higher or lower, based on these assumptions, your costs would be: One Year Three Years Five Years Ten Years $ 100 $ 312 $ 542 $ 1201 Portfolio Turnover The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio) 8 Principal Investment Risks 9 POR\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "PROFESSIONALLY MANAGED PORTFOLIOS",
-        "etf_name": "Akre Focus ETF",
-        "strategy": "The Akre Focus ETF (the \u201cFund\u201d) seeks to achieve long-term capital appreciation Although your actual costs may be higher or lower, based on these assumptions, your costs would be: One Year Three Years Five Years Ten Years $ 100 $ 312 $ 542 $ 1201 Portfolio Turnover The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio) 8 Principal Investment Risks 9 POR",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:42.667065+00:00",
-    "form_type": "485APOS",
-    "cik": "0001592900",
-    "company_name": "EA Series Trust",
-    "accession_number": "0001592900-26-005075",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026005075/0001592900-26-005075-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1592900/000159290026005075/avoryavdc485a.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026005075/avoryavdc485a.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: EA Series Trust\nETF Name: Total Annual Fund\nStrategy: Because the Fund may invest in other ETFs, the Fund\u2019s investment The Fund is an actively managed exchange-traded fund (\u201cETF\u201d) that invests primarily in dividend-paying companies selected by Avory & Co., the Fund\u2019s investment sub-adviser (the \u201cSub-Adviser\u201d) From time to time, the Fund may also invest in other ETFs to achieve broader exposure to a group of dividend-paying companies when the Sub-Adviser believes such ex\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "EA Series Trust",
-        "etf_name": "Total Annual Fund",
-        "strategy": "Because the Fund may invest in other ETFs, the Fund\u2019s investment The Fund is an actively managed exchange-traded fund (\u201cETF\u201d) that invests primarily in dividend-paying companies selected by Avory & Co., the Fund\u2019s investment sub-adviser (the \u201cSub-Adviser\u201d) From time to time, the Fund may also invest in other ETFs to achieve broader exposure to a group of dividend-paying companies when the Sub-Adviser believes such ex",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:46.832843+00:00",
-    "form_type": "485APOS",
-    "cik": "0000890540",
-    "company_name": "Advisors' Inner Circle Fund II",
-    "accession_number": "0001398344-26-020391",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/890540/000139834426020391/0001398344-26-020391-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/890540/000139834426020391/fp0101806-1_485apos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/890540/000139834426020391/fp0101806-1_485apos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Advisors' Inner Circle Fund II\nETF Name: LLC Tier1 Alpha Passive-Aware US Large Cap Equities ETF\nStrategy: As a secondary objective, the Fund seeks to reduce the volatility of its returns relative to an investment in U.S The allocation between the strategies may cause the Fund to underperform other funds with similar investment objectives or the markets in which it invests\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Advisors' Inner Circle Fund II",
-        "etf_name": "LLC Tier1 Alpha Passive-Aware US Large Cap Equities ETF",
-        "strategy": "As a secondary objective, the Fund seeks to reduce the volatility of its returns relative to an investment in U.S The allocation between the strategies may cause the Fund to underperform other funds with similar investment objectives or the markets in which it invests",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:50.260034+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001924868",
-    "company_name": "Tidal Trust II",
-    "accession_number": "0001999371-26-025930",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126025930/0001999371-26-025930-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1924868/000199937126025930/darp-485bpos_112026.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126025930/darp-485bpos_112026.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Tidal Trust II\nETF Name: Grizzle Growth ETF\nStrategy: The Grizzle Growth ETF (the \u201cFund\u201d) seeks capital appreciation Grizzle Growth ETF - 1 Additional Information about the Fund 12 Portfolio Holdings Information 20\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Tidal Trust II",
-        "etf_name": "Grizzle Growth ETF",
-        "strategy": "The Grizzle Growth ETF (the \u201cFund\u201d) seeks capital appreciation Grizzle Growth ETF - 1 Additional Information about the Fund 12 Portfolio Holdings Information 20",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:25:54.010369+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001592900",
-    "company_name": "EA Series Trust",
-    "accession_number": "0001592900-26-005073",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026005073/0001592900-26-005073-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1592900/000159290026005073/ck0001592900-20261120.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026005073/ck0001592900-20261120.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: EA Series Trust\nETF Name: Unknown\nStrategy: PRINCIPAL INVESTMENT STRATEGIES The Fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks to achieve its investment objective by investing in a combination of exchange-traded options contracts that provide exposure to one or more ETFs that seek to track a large-capitalization U.S PRINCIPAL INVESTMENT STRATEGIES The Fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks to achieve its invest\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "EA Series Trust",
-        "etf_name": "Unknown",
-        "strategy": "PRINCIPAL INVESTMENT STRATEGIES The Fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks to achieve its investment objective by investing in a combination of exchange-traded options contracts that provide exposure to one or more ETFs that seek to track a large-capitalization U.S PRINCIPAL INVESTMENT STRATEGIES The Fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks to achieve its invest",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:26:09.145390+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001924868",
-    "company_name": "Tidal Trust II",
-    "accession_number": "0001999371-26-025918",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126025918/0001999371-26-025918-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1924868/000199937126025918/ym-485bpos_112026.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126025918/ym-485bpos_112026.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: Tidal Trust II\nETF Name: Storage Portfolio Option Income ETF\nStrategy: is to seek exposure to the share price of Affirm Holdings, Inc Although your actual costs may be higher or lower, based on these assumptions your costs would be: 1 Year 3 Years $ 103 $ 322 Portfolio Turnover The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio)\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "Tidal Trust II",
-        "etf_name": "Storage Portfolio Option Income ETF",
-        "strategy": "is to seek exposure to the share price of Affirm Holdings, Inc Although your actual costs may be higher or lower, based on these assumptions your costs would be: 1 Year 3 Years $ 103 $ 322 Portfolio Turnover The Fund pays transaction costs, such as commissions, when it buys and sells securities (or \u201cturns over\u201d its portfolio)",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:26:15.583506+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001689873",
-    "company_name": "GraniteShares ETF Trust",
-    "accession_number": "0001493152-26-053455",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226053455/0001493152-26-053455-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1689873/000149315226053455/form485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226053455/form485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: GraniteShares ETF Trust\nETF Name: The Underlying ETF\nStrategy: The Fund seeks daily investment results, before The Fund is an actively managed exchange traded fund that attempts to replicate 2 times (200%) the daily percentage change of the Underlying ETF by entering into financial instruments such as swaps and options on the Underlying ETF as well as directly purchasing the Underlying ETF\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "GraniteShares ETF Trust",
-        "etf_name": "The Underlying ETF",
-        "strategy": "The Fund seeks daily investment results, before The Fund is an actively managed exchange traded fund that attempts to replicate 2 times (200%) the daily percentage change of the Underlying ETF by entering into financial instruments such as swaps and options on the Underlying ETF as well as directly purchasing the Underlying ETF",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:26:22.120054+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000844779",
-    "company_name": "BLACKROCK FUNDS",
-    "accession_number": "0001193125-26-470071",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/844779/000119312526470071/0001193125-26-470071-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/844779/000119312526470071/d110022d485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/844779/000119312526470071/d110022d485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: BLACKROCK FUNDS\nETF Name: Unknown\nStrategy: The investment objective of the Fund is to seek to track the investment results of an index composed of mid-capitalization U.S This investment objective is a non-fundamental policy of the Fund and may not be changed without 30 days\u2019 prior notice to shareholders\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "BLACKROCK FUNDS",
-        "etf_name": "Unknown",
-        "strategy": "The investment objective of the Fund is to seek to track the investment results of an index composed of mid-capitalization U.S This investment objective is a non-fundamental policy of the Fund and may not be changed without 30 days\u2019 prior notice to shareholders",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:26:25.510859+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001537140",
-    "company_name": "NORTHERN LIGHTS FUND TRUST III",
-    "accession_number": "0001580642-26-007831",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1537140/000158064226007831/0001580642-26-007831-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1537140/000158064226007831/counterpoint-qle_etf485b.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1537140/000158064226007831/counterpoint-qle_etf485b.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: NORTHERN LIGHTS FUND TRUST III\nETF Name: Counterpoint Quantitative Large Equity ETF\nStrategy: may be changed by the Board of Trustees upon 60 days\u2019 written notice to shareholders AND RELATED RISKS INVESTMENT OBJECTIVE: The Fund seeks long-term capital appreciation The Fund\u2019s investment objective may be changed by the Board of Trustees upon 60 days\u2019 written notice to shareholders\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "NORTHERN LIGHTS FUND TRUST III",
-        "etf_name": "Counterpoint Quantitative Large Equity ETF",
-        "strategy": "may be changed by the Board of Trustees upon 60 days\u2019 written notice to shareholders AND RELATED RISKS INVESTMENT OBJECTIVE: The Fund seeks long-term capital appreciation The Fund\u2019s investment objective may be changed by the Board of Trustees upon 60 days\u2019 written notice to shareholders",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:26:28.123319+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001537140",
-    "company_name": "NORTHERN LIGHTS FUND TRUST III",
-    "accession_number": "0001580642-26-007829",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1537140/000158064226007829/0001580642-26-007829-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1537140/000158064226007829/quantitative-ie_etf485b.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1537140/000158064226007829/quantitative-ie_etf485b.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: NORTHERN LIGHTS FUND TRUST III\nETF Name: Counterpoint Quantitative International Equity ETF\nStrategy: may be changed by the Board of Trustees upon 60 days\u2019 written notice to shareholders AND RELATED RISKS INVESTMENT OBJECTIVE: The Fund seeks long-term capital appreciation The Fund\u2019s investment objective may be changed by the Board of Trustees upon 60 days\u2019 written notice to shareholders\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "NORTHERN LIGHTS FUND TRUST III",
-        "etf_name": "Counterpoint Quantitative International Equity ETF",
-        "strategy": "may be changed by the Board of Trustees upon 60 days\u2019 written notice to shareholders AND RELATED RISKS INVESTMENT OBJECTIVE: The Fund seeks long-term capital appreciation The Fund\u2019s investment objective may be changed by the Board of Trustees upon 60 days\u2019 written notice to shareholders",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:26:34.287887+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000844779",
-    "company_name": "BLACKROCK FUNDS",
-    "accession_number": "0001193125-26-469939",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/844779/000119312526469939/0001193125-26-469939-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/844779/000119312526469939/d184866d485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/844779/000119312526469939/d184866d485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: BLACKROCK FUNDS\nETF Name: Stock Market Index Fund\nStrategy: The investment objective of iShares Total U.S Stock Market Index Fund Investment Objective The investment objective of iShares Total U.S\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "BLACKROCK FUNDS",
-        "etf_name": "Stock Market Index Fund",
-        "strategy": "The investment objective of iShares Total U.S Stock Market Index Fund Investment Objective The investment objective of iShares Total U.S",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:26:37.670502+00:00",
-    "form_type": "485BPOS",
-    "cik": "0001689873",
-    "company_name": "GraniteShares ETF Trust",
-    "accession_number": "0001493152-26-053442",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226053442/0001493152-26-053442-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1689873/000149315226053442/form485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226053442/form485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: GraniteShares ETF Trust\nETF Name: Digital Infrastructure ETF\nStrategy: The Fund seeks daily investment results, before The Fund is an actively managed exchange traded fund that attempts to replicate 2 times (200%) the daily percentage change of the Underlying ETF by entering into financial instruments such as swaps and options on the Underlying ETF as well as directly purchasing the Underlying ETF\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "GraniteShares ETF Trust",
-        "etf_name": "Digital Infrastructure ETF",
-        "strategy": "The Fund seeks daily investment results, before The Fund is an actively managed exchange traded fund that attempts to replicate 2 times (200%) the daily percentage change of the Underlying ETF by entering into financial instruments such as swaps and options on the Underlying ETF as well as directly purchasing the Underlying ETF",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-20T22:26:44.169576+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000844779",
-    "company_name": "BLACKROCK FUNDS",
-    "accession_number": "0001193125-26-469902",
-    "filed_date": "2026-11-20",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/844779/000119312526469902/0001193125-26-469902-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/844779/000119312526469902/d942219d485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/844779/000119312526469902/d942219d485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: BLACKROCK FUNDS\nETF Name: BlackRock Short Obligations Fund\nStrategy: To achieve its investment objective, the Fund may invest in corporate securities, mortgage- and asset-backed securities, and money market instruments, including government, U.S Changing interest rates may have unpredictable effects on markets, may result in heightened market volatility and may detract from the Fund\u2019s ability to achieve its investment objective\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "BLACKROCK FUNDS",
-        "etf_name": "BlackRock Short Obligations Fund",
-        "strategy": "To achieve its investment objective, the Fund may invest in corporate securities, mortgage- and asset-backed securities, and money market instruments, including government, U.S Changing interest rates may have unpredictable effects on markets, may result in heightened market volatility and may detract from the Fund\u2019s ability to achieve its investment objective",
         "is_alert_worthy": "LOW"
       }
     ],
