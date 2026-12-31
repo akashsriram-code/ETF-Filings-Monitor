@@ -1,5 +1,63 @@
 [
   {
+    "created_at": "2026-12-31T02:42:23.295914+00:00",
+    "form_type": "485BPOS",
+    "cik": "0001506001",
+    "company_name": "Neuberger Berman ETF Trust",
+    "accession_number": "0001213900-26-134147",
+    "filed_date": "2026-12-30",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1506001/000121390026134147/0001213900-26-134147-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1506001/000121390026134147/ea0316782-01_485bpos.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1506001/000121390026134147/ea0316782-01_485bpos.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Neuberger Berman ETF Trust\nETF Name: Neuberger Floating Rate Income ETF\nStrategy: Any investment objective, policy, or limitation that is not fundamental may be changed by the trustees of the Trust (\u201cFund Trustees\u201d) without shareholder approval\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Neuberger Berman ETF Trust",
+        "etf_name": "Neuberger Floating Rate Income ETF",
+        "strategy": "Any investment objective, policy, or limitation that is not fundamental may be changed by the trustees of the Trust (\u201cFund Trustees\u201d) without shareholder approval",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
+    "created_at": "2026-12-31T02:42:26.407578+00:00",
+    "form_type": "485APOS",
+    "cik": "0001936157",
+    "company_name": "Elevation Series Trust",
+    "accession_number": "0001999371-26-028894",
+    "filed_date": "2026-12-30",
+    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/1936157/000199937126028894/0001999371-26-028894-index.html",
+    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1936157/000199937126028894/est-485apos_123026.htm",
+    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/1936157/000199937126028894/est-485apos_123026.htm",
+    "matched_keywords": [],
+    "is_crypto": false,
+    "synopsis": "Synopsis 1\nFiler: Elevation Series Trust\nETF Name: Page Clough Absolute Return ETF\nStrategy: While the Fund\u2019s equity exposure strategy focuses on investments in U.S equity securities, the Fund\u2019s strategy also includes investments in companies organized in the U.S of the Fund The Fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks to achieve its investment objective by purchasing securities that Clough Capital Partners L.P\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
+    "synopsis_items": [
+      {
+        "filer": "Elevation Series Trust",
+        "etf_name": "Page Clough Absolute Return ETF",
+        "strategy": "While the Fund\u2019s equity exposure strategy focuses on investments in U.S equity securities, the Fund\u2019s strategy also includes investments in companies organized in the U.S of the Fund The Fund is an actively managed exchange-traded fund (\u201cETF\u201d) that seeks to achieve its investment objective by purchasing securities that Clough Capital Partners L.P",
+        "is_alert_worthy": "LOW"
+      }
+    ],
+    "wire_recommendation": "LOW",
+    "why_this_matters": [
+      "Captured for ETF desk triage and potential wire follow-up.",
+      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
+    ],
+    "email_sent": true,
+    "error": null
+  },
+  {
     "created_at": "2026-12-30T22:09:28.581282+00:00",
     "form_type": "485BPOS",
     "cik": "0000088525",
@@ -14440,64 +14498,6 @@
         "filer": "ALLSPRING EXCHANGE-TRADED FUNDS TRUST",
         "etf_name": "REGULATORY BENCHMARK STRATEGY BENCHMARK LT Large Core ETF",
         "strategy": "The Fund seeks long-term capital appreciation Allspring Active ETFs 5 Back to LT Large Growth ETF Summary Investment Objective The Fund seeks long-term capital appreciation",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-24T15:24:49.537020+00:00",
-    "form_type": "485APOS",
-    "cik": "0000088525",
-    "company_name": "GUGGENHEIM FUNDS TRUST",
-    "accession_number": "0001193125-26-472899",
-    "filed_date": "2026-11-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/88525/000119312526472899/0001193125-26-472899-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/88525/000119312526472899/d140105d485apos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/88525/000119312526472899/d140105d485apos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: GUGGENHEIM FUNDS TRUST\nETF Name: Risk Factors Each Fund\nStrategy: and the summaries of risks associated with the same are described in the \u201cFund Summaries\u201d and \u201cDescriptions of\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "GUGGENHEIM FUNDS TRUST",
-        "etf_name": "Risk Factors Each Fund",
-        "strategy": "and the summaries of risks associated with the same are described in the \u201cFund Summaries\u201d and \u201cDescriptions of",
-        "is_alert_worthy": "LOW"
-      }
-    ],
-    "wire_recommendation": "LOW",
-    "why_this_matters": [
-      "Captured for ETF desk triage and potential wire follow-up.",
-      "Escalate when the filing changes strategy, structure, exposure, or launch timing."
-    ],
-    "email_sent": true,
-    "error": null
-  },
-  {
-    "created_at": "2026-11-24T15:24:54.049731+00:00",
-    "form_type": "485BPOS",
-    "cik": "0000277751",
-    "company_name": "JANUS INVESTMENT FUND",
-    "accession_number": "0001193125-26-472780",
-    "filed_date": "2026-11-23",
-    "sec_index_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526472780/0001193125-26-472780-index.html",
-    "sec_filing_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/277751/000119312526472780/d147162d485bpos.htm",
-    "primary_document_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526472780/d147162d485bpos.htm",
-    "matched_keywords": [],
-    "is_crypto": false,
-    "synopsis": "Synopsis 1\nFiler: JANUS INVESTMENT FUND\nETF Name: Janus Investment Fund\nStrategy: If there is a material change to the Fund\u2019s investment objective or p nt account (in which case you may be taxed upon withdrawal of your investment from such account) 11 \u00bd Janus Investment Fund ADDITIONAL INVESTMENT STRATEGIES AND GENERAL PORTFOLIO POLICIES The Fund\u2019s Board of Trustees (\u201cTrustees\u201d) may change the Fund\u2019s investment objective or non-fundamental without a shareholder vote\nIS ALERT WORTHY: LOW\n\nWhy this matters:\n- Captured for ETF desk triage and potential wire follow-up.\n- Escalate when the filing changes strategy, structure, exposure, or launch timing.",
-    "synopsis_items": [
-      {
-        "filer": "JANUS INVESTMENT FUND",
-        "etf_name": "Janus Investment Fund",
-        "strategy": "If there is a material change to the Fund\u2019s investment objective or p nt account (in which case you may be taxed upon withdrawal of your investment from such account) 11 \u00bd Janus Investment Fund ADDITIONAL INVESTMENT STRATEGIES AND GENERAL PORTFOLIO POLICIES The Fund\u2019s Board of Trustees (\u201cTrustees\u201d) may change the Fund\u2019s investment objective or non-fundamental without a shareholder vote",
         "is_alert_worthy": "LOW"
       }
     ],
